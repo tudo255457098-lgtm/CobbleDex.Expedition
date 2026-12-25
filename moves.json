@@ -1,0 +1,8471 @@
+{
+    "pound": {
+        "zh": "拍击",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 35,
+        "desc": "使用长长的尾巴或手等拍打对手进行攻击。"
+    },
+    "fury-attack": {
+        "zh": "乱击",
+        "power": 15,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 20,
+        "desc": "用角或喙刺向对手进行攻击。连续攻击２～５次。"
+    },
+    "vice-grip": {
+        "zh": "夹住",
+        "power": 55,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "将对手从两侧夹住，给予伤害。"
+    },
+    "razor-wind": {
+        "zh": "旋风刀",
+        "power": 80,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "制造风之刃，于第２回合攻击对手。容易击中要害。"
+    },
+    "wing-attack": {
+        "zh": "翅膀攻击",
+        "power": 60,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 35,
+        "desc": "大大地展开美丽的翅膀，将其撞向对手进行攻击。"
+    },
+    "comet-punch": {
+        "zh": "连续拳",
+        "power": 18,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 15,
+        "desc": "用拳头怒涛般的殴打对手进行攻击。连续攻击２～５次。"
+    },
+    "thunder-punch": {
+        "zh": "雷电拳",
+        "power": 75,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用充满电流的拳头攻击对手。有时会让对手陷入麻痹状态。"
+    },
+    "double-kick": {
+        "zh": "二连踢",
+        "power": 30,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "用２只脚踢飞对手进行攻击。连续２次给予伤害。"
+    },
+    "bind": {
+        "zh": "绑紧",
+        "power": 15,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 20,
+        "desc": "使用长长的身体或藤蔓等，在４～５回合内绑紧对手进行攻击。"
+    },
+    "horn-attack": {
+        "zh": "角撞",
+        "power": 65,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "用尖锐的角攻击对手。"
+    },
+    "double-slap": {
+        "zh": "连环巴掌",
+        "power": 15,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 10,
+        "desc": "用连环巴掌拍打对手进行攻击。连续攻击２～５次。"
+    },
+    "guillotine": {
+        "zh": "断头钳",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 30,
+        "pp": 5,
+        "desc": "用大钳子或剪刀等夹断对手进行攻击。只要命中就会一击昏厥。"
+    },
+    "karate-chop": {
+        "zh": "空手劈",
+        "power": 50,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "用锋利的手刀劈向对手进行攻击。容易击中要害。"
+    },
+    "pay-day": {
+        "zh": "聚宝功",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "向对手的身体投掷小金币进行攻击。战斗后可以拿到钱。"
+    },
+    "headbutt": {
+        "zh": "头锤",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "将头伸出，笔直地扑向对手进行攻击。有时会使对手畏缩。"
+    },
+    "stomp": {
+        "zh": "踩踏",
+        "power": 65,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用大脚踩踏对手进行攻击。有时会使对手畏缩。"
+    },
+    "vine-whip": {
+        "zh": "藤鞭",
+        "power": 45,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "用如同鞭子般弯曲而细长的藤蔓摔打对手进行攻击。"
+    },
+    "slam": {
+        "zh": "摔打",
+        "power": 80,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 75,
+        "pp": 20,
+        "desc": "使用长长的尾巴或藤蔓等摔打对手进行攻击。"
+    },
+    "gust": {
+        "zh": "起风",
+        "power": 40,
+        "type": "flying",
+        "cls": "special",
+        "acc": 100,
+        "pp": 35,
+        "desc": "用翅膀将刮起的狂风袭向对手进行攻击。"
+    },
+    "ice-punch": {
+        "zh": "冰冻拳",
+        "power": 75,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用充满寒气的拳头攻击对手。有时会让对手陷入冰冻状态。"
+    },
+    "rolling-kick": {
+        "zh": "回旋踢",
+        "power": 60,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 15,
+        "desc": "一边使身体快速旋转，一边踢飞对手进行攻击。有时会使对手畏缩。"
+    },
+    "mega-punch": {
+        "zh": "百万吨重拳",
+        "power": 80,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 20,
+        "desc": "用充满力量的拳头攻击对手。"
+    },
+    "cut": {
+        "zh": "居合斩",
+        "power": 50,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 30,
+        "desc": "用镰刀或爪子等切斩对手进行攻击。"
+    },
+    "sand-attack": {
+        "zh": "泼沙",
+        "power": null,
+        "type": "ground",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手脸上泼沙子，从而降低命中率。"
+    },
+    "mega-kick": {
+        "zh": "百万吨重踢",
+        "power": 120,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 75,
+        "pp": 5,
+        "desc": "使出力大无穷的重踢踢飞对手进行攻击。"
+    },
+    "scratch": {
+        "zh": "抓",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 35,
+        "desc": "用坚硬且无比锋利的爪子抓对手进行攻击。"
+    },
+    "horn-drill": {
+        "zh": "角钻",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 30,
+        "pp": 5,
+        "desc": "用旋转的角刺入对手进行攻击。只要命中就会一击昏厥。"
+    },
+    "jump-kick": {
+        "zh": "飞踢",
+        "power": 100,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 10,
+        "desc": "使出高高的腾空踢攻击对手。如果踢偏则自己会受到伤害。"
+    },
+    "fly": {
+        "zh": "飞翔",
+        "power": 90,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 15,
+        "desc": "第１回合飞上天空，第２回合攻击对手。"
+    },
+    "fire-punch": {
+        "zh": "火焰拳",
+        "power": 75,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用充满火焰的拳头攻击对手。有时会让对手陷入灼伤状态。"
+    },
+    "swords-dance": {
+        "zh": "剑舞",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "激烈地跳起战舞提高气势。大幅提高自己的攻击。"
+    },
+    "wrap": {
+        "zh": "紧束",
+        "power": 15,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 20,
+        "desc": "使用长长的身体或藤蔓等，在４～５回合内紧束对手进行攻击。"
+    },
+    "tackle": {
+        "zh": "撞击",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 35,
+        "desc": "用整个身体撞向对手进行攻击。"
+    },
+    "whirlwind": {
+        "zh": "吹飞",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "吹飞对手，强制拉后备宝可梦上场。如果对手为野生宝可梦，战斗将直接结束。"
+    },
+    "body-slam": {
+        "zh": "泰山压顶",
+        "power": 85,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用整个身体压住对手进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "take-down": {
+        "zh": "猛撞",
+        "power": 90,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 20,
+        "desc": "以惊人的气势撞向对手进行攻击。自己也会受到少许伤害。"
+    },
+    "thrash": {
+        "zh": "大闹一番",
+        "power": 120,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在２～３回合内，乱打一气地攻击对手。大闹一番后自己会陷入混乱。"
+    },
+    "tail-whip": {
+        "zh": "摇尾巴",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 30,
+        "desc": "可爱地左右摇晃尾巴，诱使对手疏忽大意。会降低对手的防御。"
+    },
+    "double-edge": {
+        "zh": "舍身冲撞",
+        "power": 120,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "拼命地猛撞向对手进行攻击。自己也会受到不小的伤害。"
+    },
+    "twineedle": {
+        "zh": "双针",
+        "power": 25,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "将２根针刺入对手，连续２次给予伤害。有时会让对手陷入中毒状态。"
+    },
+    "poison-sting": {
+        "zh": "毒针",
+        "power": 15,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 35,
+        "desc": "将有毒的针刺入对手进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "leer": {
+        "zh": "瞪眼",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 30,
+        "desc": "用犀利的眼神使其害怕，从而降低对手的防御。"
+    },
+    "sonic-boom": {
+        "zh": "音爆",
+        "power": null,
+        "type": "normal",
+        "cls": "special",
+        "acc": 90,
+        "pp": 20,
+        "desc": "将冲击波撞向对手进行攻击。必定会给予20的伤害。"
+    },
+    "bite": {
+        "zh": "咬住",
+        "power": 60,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "用尖锐的牙咬住对手进行攻击。有时会使对手畏缩。"
+    },
+    "growl": {
+        "zh": "叫声",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 40,
+        "desc": "让对手听可爱的叫声，引开注意力使其疏忽，从而降低对手的攻击。"
+    },
+    "supersonic": {
+        "zh": "超音波",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 55,
+        "pp": 20,
+        "desc": "从身体发出特殊的音波，从而使对手混乱。"
+    },
+    "disable": {
+        "zh": "定身法",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "阻碍对手行动，之前使出的招式将在４回合内无法使用。"
+    },
+    "acid": {
+        "zh": "溶解液",
+        "power": 40,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 30,
+        "desc": "将强酸泼向对手进行攻击。有时会降低对手的特防。"
+    },
+    "roar": {
+        "zh": "吼叫",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "放走对手，强制拉后备宝可梦上场。如果对手为野生宝可梦，战斗将直接结束。"
+    },
+    "pin-missile": {
+        "zh": "飞弹针",
+        "power": 25,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 20,
+        "desc": "向对手发射锐针进行攻击。连续攻击２～５次。"
+    },
+    "flamethrower": {
+        "zh": "喷射火焰",
+        "power": 90,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手发射烈焰进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "mist": {
+        "zh": "白雾",
+        "power": null,
+        "type": "ice",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "用白雾覆盖身体。在５回合内不会让对手降低自己的能力。"
+    },
+    "ice-beam": {
+        "zh": "冰冻光束",
+        "power": 90,
+        "type": "ice",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手发射冰冻光束进行攻击。有时会让对手陷入冰冻状态。"
+    },
+    "water-gun": {
+        "zh": "水枪",
+        "power": 40,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 25,
+        "desc": "向对手猛烈地喷射水流进行攻击。"
+    },
+    "hydro-pump": {
+        "zh": "水炮",
+        "power": 110,
+        "type": "water",
+        "cls": "special",
+        "acc": 80,
+        "pp": 5,
+        "desc": "向对手猛烈地喷射大量水流进行攻击。"
+    },
+    "surf": {
+        "zh": "冲浪",
+        "power": 90,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "利用大浪攻击自己周围所有的宝可梦。"
+    },
+    "blizzard": {
+        "zh": "暴风雪",
+        "power": 110,
+        "type": "ice",
+        "cls": "special",
+        "acc": 70,
+        "pp": 5,
+        "desc": "将猛烈的暴风雪刮向对手进行攻击。有时会让对手陷入冰冻状态。"
+    },
+    "sing": {
+        "zh": "唱歌",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 55,
+        "pp": 15,
+        "desc": "让对手听舒适、美妙的歌声，从而陷入睡眠状态。"
+    },
+    "ember": {
+        "zh": "火花",
+        "power": 40,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 25,
+        "desc": "向对手发射小型火焰进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "bubble-beam": {
+        "zh": "泡沫光线",
+        "power": 65,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "向对手猛烈地喷射泡沫进行攻击。有时会降低对手的速度。"
+    },
+    "drill-peck": {
+        "zh": "啄钻",
+        "power": 80,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "一边旋转，一边将尖喙刺入对手进行攻击。"
+    },
+    "low-kick": {
+        "zh": "踢倒",
+        "power": null,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用力踢对手的脚，使其摔倒进行攻击。对手越重，威力越大。"
+    },
+    "aurora-beam": {
+        "zh": "极光束",
+        "power": 65,
+        "type": "ice",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "向对手发射虹色光束进行攻击。有时会降低对手的攻击。"
+    },
+    "peck": {
+        "zh": "啄",
+        "power": 35,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 35,
+        "desc": "用尖锐的喙或角刺向对手进行攻击。"
+    },
+    "counter": {
+        "zh": "双倍奉还",
+        "power": null,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "从对手那里受到物理攻击的伤害将以２倍返还给同一个对手。"
+    },
+    "leech-seed": {
+        "zh": "寄生种子",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 90,
+        "pp": 10,
+        "desc": "植入寄生种子后，将在每回合一点一点吸取对手的ＨＰ，从而用来回复自己的ＨＰ。"
+    },
+    "seismic-toss": {
+        "zh": "地球上投",
+        "power": null,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "利用引力将对手甩飞出去。给予对手和自己等级相同的伤害。"
+    },
+    "psybeam": {
+        "zh": "幻象光线",
+        "power": 65,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "向对手发射神奇的光线进行攻击。有时会使对手混乱。"
+    },
+    "submission": {
+        "zh": "地狱翻滚",
+        "power": 80,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 80,
+        "pp": 20,
+        "desc": "将对手连同自己一起摔向地面进行攻击。自己也会受到少许伤害。"
+    },
+    "mega-drain": {
+        "zh": "超级吸取",
+        "power": 40,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "吸取对手的养分进行攻击。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "strength": {
+        "zh": "怪力",
+        "power": 80,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "使出浑身力气殴打对手进行攻击。"
+    },
+    "absorb": {
+        "zh": "吸取",
+        "power": 20,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 25,
+        "desc": "吸取对手的养分进行攻击。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "razor-leaf": {
+        "zh": "飞叶快刀",
+        "power": 55,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 25,
+        "desc": "飞出叶片，切斩对手进行攻击。容易击中要害。"
+    },
+    "growth": {
+        "zh": "生长",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "让身体一下子长大，从而提高攻击和特攻。"
+    },
+    "solar-beam": {
+        "zh": "日光束",
+        "power": 120,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合收集满满的日光，第２回合发射光束进行攻击。"
+    },
+    "poison-powder": {
+        "zh": "毒粉",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": 75,
+        "pp": 35,
+        "desc": "撒出毒粉，从而让对手陷入中毒状态。"
+    },
+    "sleep-powder": {
+        "zh": "催眠粉",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 75,
+        "pp": 15,
+        "desc": "撒出麻痹粉，从而让对手陷入麻痹状态。"
+    },
+    "stun-spore": {
+        "zh": "麻痹粉",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 75,
+        "pp": 30,
+        "desc": "撒出催眠粉，从而让对手陷入睡眠状态。"
+    },
+    "fire-spin": {
+        "zh": "火焰旋涡",
+        "power": 35,
+        "type": "fire",
+        "cls": "special",
+        "acc": 85,
+        "pp": 15,
+        "desc": "将对手困在激烈的火焰旋涡中，在４～５回合内进行攻击。"
+    },
+    "dragon-rage": {
+        "zh": "龙之怒",
+        "power": null,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将愤怒的冲击波撞向对手进行攻击。必定会给予40的伤害。"
+    },
+    "string-shot": {
+        "zh": "吐丝",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": 95,
+        "pp": 40,
+        "desc": "用口中吐出的丝缠绕对手，从而大幅降低对手的速度。"
+    },
+    "hyper-beam": {
+        "zh": "破坏光线",
+        "power": 150,
+        "type": "normal",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "向对手发射强烈的光线进行攻击。下一回合自己将无法动弹。"
+    },
+    "thunder-wave": {
+        "zh": "电磁波",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": 90,
+        "pp": 20,
+        "desc": "向对手发出微弱的电击，从而让对手陷入麻痹状态。"
+    },
+    "thunder-shock": {
+        "zh": "电击",
+        "power": 40,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 30,
+        "desc": "发出电流刺激对手进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "thunder": {
+        "zh": "打雷",
+        "power": 110,
+        "type": "electric",
+        "cls": "special",
+        "acc": 70,
+        "pp": 10,
+        "desc": "向对手劈下暴雷进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "thunderbolt": {
+        "zh": "十万伏特",
+        "power": 90,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手发出强力电击进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "petal-dance": {
+        "zh": "花瓣舞",
+        "power": 120,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在２～３回合内，散落花瓣攻击对手。之后自己会陷入混乱。"
+    },
+    "rock-throw": {
+        "zh": "落石",
+        "power": 50,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "拿起小岩石，投掷对手进行攻击。"
+    },
+    "psychic": {
+        "zh": "精神强念",
+        "power": 90,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手发送强大的念力进行攻击。有时会降低对手的特防。"
+    },
+    "confusion": {
+        "zh": "念力",
+        "power": 50,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 25,
+        "desc": "向对手发送微弱的念力进行攻击。有时会使对手混乱。"
+    },
+    "dig": {
+        "zh": "挖洞",
+        "power": 80,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合钻入地下，第２回合攻击对手。"
+    },
+    "hypnosis": {
+        "zh": "催眠术",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": 60,
+        "pp": 20,
+        "desc": "施以诱导睡意的暗示，让对手陷入睡眠状态。"
+    },
+    "agility": {
+        "zh": "高速移动",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "让身体放松变得轻盈，以便高速移动。大幅提高自己的速度。"
+    },
+    "teleport": {
+        "zh": "瞬间移动",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "可瞬间移动到其他地方。"
+    },
+    "night-shade": {
+        "zh": "黑夜魔影",
+        "power": null,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "显示恐怖幻影，给予对手与自己等级相同的伤害。"
+    },
+    "meditate": {
+        "zh": "瑜伽姿势",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "唤醒身体深处沉睡的力量，从而提高自己的攻击。"
+    },
+    "mimic": {
+        "zh": "模仿",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "将对手使用的招式变成自己的招式。"
+    },
+    "rage": {
+        "zh": "愤怒",
+        "power": 20,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "如果在使出招式后受到攻击的话，会因为愤怒而提高攻击。"
+    },
+    "screech": {
+        "zh": "刺耳声",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 85,
+        "pp": 40,
+        "desc": "发出不由自主想要捂起耳朵的刺耳声，从而大幅降低对手的防御。"
+    },
+    "double-team": {
+        "zh": "影子分身",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "通过快速移动来制造分身，扰乱对手，从而提高闪避率。"
+    },
+    "recover": {
+        "zh": "自我再生",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "让细胞再生，从而回复自己最大ＨＰ的一半。"
+    },
+    "fissure": {
+        "zh": "地裂",
+        "power": null,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 30,
+        "pp": 5,
+        "desc": "让对手掉落于地裂的深渊中。只要命中就会一击昏厥。"
+    },
+    "minimize": {
+        "zh": "变小",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "蜷缩身体显得很小，从而大幅提高自己的闪避率。"
+    },
+    "toxic": {
+        "zh": "剧毒",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": 90,
+        "pp": 10,
+        "desc": "让对手陷入剧毒状态。随着回合的推进，中毒伤害会增加。"
+    },
+    "harden": {
+        "zh": "变硬",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "全身使劲，让身体变硬，从而提高自己的防御。"
+    },
+    "confuse-ray": {
+        "zh": "奇异之光",
+        "power": null,
+        "type": "ghost",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "显示奇怪的光，扰乱对手。使对手混乱。"
+    },
+    "quick-attack": {
+        "zh": "电光一闪",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "以迅雷不及掩耳之势扑向对手。必定能够先制攻击。"
+    },
+    "smokescreen": {
+        "zh": "烟幕",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "向对手喷出烟或墨汁等，从而降低对手的命中率。"
+    },
+    "barrier": {
+        "zh": "屏障",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "制造坚固的壁障，从而大幅提高自己的防御。"
+    },
+    "withdraw": {
+        "zh": "缩入壳中",
+        "power": null,
+        "type": "water",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "缩入壳里保护身体，从而提高自己的防御。"
+    },
+    "bide": {
+        "zh": "忍耐",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "在２回合内忍受攻击，受到的伤害会２倍返还给对手。"
+    },
+    "reflect": {
+        "zh": "反射壁",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "利用神奇的墙壁，在５回合内减弱从对手那里受到的物理攻击的伤害。"
+    },
+    "light-screen": {
+        "zh": "光墙",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "利用神奇的墙壁，在５回合内减弱从对手那里受到的特殊攻击的伤害。"
+    },
+    "metronome": {
+        "zh": "挥指",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "挥动手指刺激自己的大脑，从许多的招式中随机使出１个。"
+    },
+    "focus-energy": {
+        "zh": "聚气",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "深深地吸口气，集中精神。自己的攻击会变得容易击中要害。"
+    },
+    "defense-curl": {
+        "zh": "变圆",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "将身体蜷曲变圆，从而提高自己的防御。"
+    },
+    "mirror-move": {
+        "zh": "鹦鹉学舌",
+        "power": null,
+        "type": "flying",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "模仿对手使用的招式，自己也使用相同招式。"
+    },
+    "egg-bomb": {
+        "zh": "炸蛋",
+        "power": 100,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 75,
+        "pp": 10,
+        "desc": "向对手投掷蛋进行攻击。"
+    },
+    "haze": {
+        "zh": "黑雾",
+        "power": null,
+        "type": "ice",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "升起黑雾，将正在场上战斗的全体宝可梦的能力变回原点。"
+    },
+    "self-destruct": {
+        "zh": "自爆",
+        "power": 200,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "自己爆炸，给予周围所有宝可梦伤害。自己也会陷入昏厥。"
+    },
+    "lick": {
+        "zh": "舌舔",
+        "power": 30,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "用长长的舌头舔对手进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "skull-bash": {
+        "zh": "火箭头锤",
+        "power": 130,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合把头缩进去，从而提高防御。第２回合攻击对手。"
+    },
+    "fire-blast": {
+        "zh": "大字爆炎",
+        "power": 110,
+        "type": "fire",
+        "cls": "special",
+        "acc": 85,
+        "pp": 5,
+        "desc": "用大字形状的火焰烧尽对手。有时会让对手陷入灼伤状态。"
+    },
+    "waterfall": {
+        "zh": "攀瀑",
+        "power": 80,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "以惊人的气势扑向对手。有时会使对手畏缩。"
+    },
+    "soft-boiled": {
+        "zh": "生蛋",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "回复自己最大ＨＰ的一半。"
+    },
+    "earthquake": {
+        "zh": "地震",
+        "power": 100,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "利用地震的冲击，攻击自己周围所有的宝可梦。"
+    },
+    "high-jump-kick": {
+        "zh": "飞膝踢",
+        "power": 130,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "跳起后用膝盖撞击对手。如果踢偏则自己会受到伤害。"
+    },
+    "amnesia": {
+        "zh": "瞬间失忆",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "将头脑清空，瞬间忘记某事，从而大幅提高自己的特防。"
+    },
+    "swift": {
+        "zh": "高速星星",
+        "power": 60,
+        "type": "normal",
+        "cls": "special",
+        "acc": null,
+        "pp": 20,
+        "desc": "发射星形的光攻击对手。攻击必定会命中。"
+    },
+    "sludge": {
+        "zh": "污泥攻击",
+        "power": 65,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用污泥投掷对手进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "kinesis": {
+        "zh": "折弯汤匙",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": 80,
+        "pp": 15,
+        "desc": "弯曲汤匙，扰乱对手，从而降低对手的命中率。"
+    },
+    "glare": {
+        "zh": "大蛇瞪眼",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 30,
+        "desc": "用腹部的花纹使对手害怕，从而让其陷入麻痹状态。"
+    },
+    "poison-gas": {
+        "zh": "毒瓦斯",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": 90,
+        "pp": 40,
+        "desc": "将毒气吹向对手进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "spike-cannon": {
+        "zh": "尖刺加农炮",
+        "power": 20,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手发射尖刺进行攻击。连续攻击２～５次。"
+    },
+    "smog": {
+        "zh": "浊雾",
+        "power": 30,
+        "type": "poison",
+        "cls": "special",
+        "acc": 70,
+        "pp": 20,
+        "desc": "将脏污的雾气吹向对手进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "clamp": {
+        "zh": "贝壳夹击",
+        "power": 35,
+        "type": "water",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 15,
+        "desc": "用非常坚固的贝壳夹住对手，持续给予伤害。"
+    },
+    "leech-life": {
+        "zh": "吸血",
+        "power": 80,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "吸取对手的养分进行攻击。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "transform": {
+        "zh": "变身",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "变身成对手宝可梦的样子，能够使用和对手完全相同的招式。"
+    },
+    "lovely-kiss": {
+        "zh": "恶魔之吻",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 75,
+        "pp": 10,
+        "desc": "用恶魔般的可爱姿势迷住对手，使其陷入睡眠状态。"
+    },
+    "dream-eater": {
+        "zh": "食梦",
+        "power": 100,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "吃掉正在睡觉的对手的梦进行攻击。回复对手所受到伤害的一半ＨＰ。"
+    },
+    "bone-club": {
+        "zh": "骨棒",
+        "power": 65,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 20,
+        "desc": "用骨头棒殴打对手进行攻击。有时会使对手畏缩。"
+    },
+    "constrict": {
+        "zh": "缠绕",
+        "power": 10,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 35,
+        "desc": "用触手或藤蔓等缠住对手进行攻击。有时会降低对手的速度。"
+    },
+    "sky-attack": {
+        "zh": "神鸟猛击",
+        "power": 140,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 5,
+        "desc": "第２回合攻击对手。有时会使对手畏缩。容易击中要害。"
+    },
+    "barrage": {
+        "zh": "投球",
+        "power": 15,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 20,
+        "desc": "向对手投掷圆形物体进行攻击。连续攻击２～５次。"
+    },
+    "bubble": {
+        "zh": "泡沫",
+        "power": 40,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 30,
+        "desc": "向对手喷射泡沫进行攻击。有时会降低对手的速度。"
+    },
+    "spore": {
+        "zh": "蘑菇孢子",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "沙沙沙地撒出蘑菇孢子，从而让对手陷入睡眠状态。"
+    },
+    "dizzy-punch": {
+        "zh": "迷昏拳",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "有节奏地出拳攻击对手。有时会使对手混乱。"
+    },
+    "flash": {
+        "zh": "闪光",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "使出光芒，从而降低对手的命中率。"
+    },
+    "splash": {
+        "zh": "跃起",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "也不攻击只是一蹦一蹦地跳，什么都不会发生…"
+    },
+    "psywave": {
+        "zh": "精神波",
+        "power": null,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手发射神奇的念波进行攻击。每次使用，伤害都会改变。"
+    },
+    "acid-armor": {
+        "zh": "溶化",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "通过细胞的变化进行液化，从而大幅提高自己的防御。"
+    },
+    "crabhammer": {
+        "zh": "蟹钳锤",
+        "power": 100,
+        "type": "water",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用大钳子敲打对手进行攻击。容易击中要害。"
+    },
+    "explosion": {
+        "zh": "大爆炸",
+        "power": 250,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "自己爆炸，给予周围所有宝可梦伤害。自己也会陷入昏厥。"
+    },
+    "bonemerang": {
+        "zh": "骨头回力镖",
+        "power": 50,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用手中的骨头投掷对手，来回连续２次给予伤害。"
+    },
+    "fury-swipes": {
+        "zh": "乱抓",
+        "power": 18,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 80,
+        "pp": 15,
+        "desc": "用爪子或镰刀等抓对手进行攻击。连续攻击２～５次。"
+    },
+    "rock-slide": {
+        "zh": "岩崩",
+        "power": 75,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "将大岩石猛烈地撞向对手进行攻击。有时会使对手畏缩。"
+    },
+    "tri-attack": {
+        "zh": "三重攻击",
+        "power": 80,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手发射３种光线进行攻击。有时会让对手陷入麻痹、灼伤或冰冻状态。"
+    },
+    "rest": {
+        "zh": "睡觉",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "连续睡上２回合。回复自己的全部ＨＰ以及治愈所有异常状态。"
+    },
+    "slash": {
+        "zh": "劈开",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用爪子或镰刀等劈开对手进行攻击。容易击中要害。"
+    },
+    "hyper-fang": {
+        "zh": "必杀门牙",
+        "power": 80,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "用尖锐的门牙咬住对手进行攻击。有时会使对手畏缩。"
+    },
+    "conversion": {
+        "zh": "纹理",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "将自己的属性变成和上次使用的招式相同的属性。"
+    },
+    "super-fang": {
+        "zh": "愤怒门牙",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用锋利的门牙猛烈地咬住对手进行攻击。对手的ＨＰ减半。"
+    },
+    "substitute": {
+        "zh": "替身",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "削减少许自己的ＨＰ，制造分身。分身将成为自己的替身。"
+    },
+    "sketch": {
+        "zh": "写生",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 1,
+        "desc": "将对手使用的招式永久变成自己的招式。"
+    },
+    "sharpen": {
+        "zh": "棱角化",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "将皮肤变得又硬又尖，从而提高自己的攻击。"
+    },
+    "triple-kick": {
+        "zh": "三连踢",
+        "power": 10,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "连续３次踢对手进行攻击。每踢中一次，威力就会提高。"
+    },
+    "thief": {
+        "zh": "小偷",
+        "power": 60,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "攻击的同时盗取对手的道具。"
+    },
+    "nightmare": {
+        "zh": "恶梦",
+        "power": null,
+        "type": "ghost",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "让正在睡觉的对手陷入恶梦，每回合会一点一点吸取其ＨＰ。"
+    },
+    "struggle": {
+        "zh": "挣扎",
+        "power": 50,
+        "type": "normal",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "当自己的ＰＰ耗尽时，使出的攻击。自己也会受到少许伤害。"
+    },
+    "mind-reader": {
+        "zh": "心之眼",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "用心感受对手的行动，下次攻击必定会命中。"
+    },
+    "snore": {
+        "zh": "打鼾",
+        "power": 50,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "在自己睡觉时，发出噪音进行攻击。有时会使对手畏缩。"
+    },
+    "conversion-2": {
+        "zh": "纹理２",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "将自己的属性变成和上次受到的招式相同的属性。"
+    },
+    "curse": {
+        "zh": "诅咒",
+        "power": null,
+        "type": "ghost",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "使用该招式的宝可梦，其属性是幽灵时，对手每回合都会受到伤害。"
+    },
+    "aeroblast": {
+        "zh": "气旋攻击",
+        "power": 100,
+        "type": "flying",
+        "cls": "special",
+        "acc": 95,
+        "pp": 5,
+        "desc": "发射空气旋涡进行攻击。容易击中要害。"
+    },
+    "spider-web": {
+        "zh": "蛛网",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "用黏黏的丝线缠住对手，使其无法逃走。"
+    },
+    "flame-wheel": {
+        "zh": "火焰轮",
+        "power": 60,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "让火焰覆盖全身，猛撞向对手进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "flail": {
+        "zh": "抓狂",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "抓狂般乱打进行攻击。自己的ＨＰ越少，招式的威力越大。"
+    },
+    "cotton-spore": {
+        "zh": "棉孢子",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 100,
+        "pp": 40,
+        "desc": "将棉花般的孢子缠住对手，从而大幅降低对手的速度。"
+    },
+    "reversal": {
+        "zh": "起死回生",
+        "power": null,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "竭尽全力进行攻击。自己的ＨＰ越少，招式的威力越大。"
+    },
+    "protect": {
+        "zh": "守住",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "完全抵挡所有的攻击。连续使出则容易失败。"
+    },
+    "scary-face": {
+        "zh": "鬼面",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用可怕的脸色使对手害怕，从而大幅降低对手的速度。"
+    },
+    "spite": {
+        "zh": "怨恨",
+        "power": null,
+        "type": "ghost",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "对对手要害的怨恨，使其招式的ＰＰ减少。"
+    },
+    "powder-snow": {
+        "zh": "细雪",
+        "power": 40,
+        "type": "ice",
+        "cls": "special",
+        "acc": 100,
+        "pp": 25,
+        "desc": "将冰冷的细雪吹向对手进行攻击。有时会让对手陷入冰冻状态。"
+    },
+    "belly-drum": {
+        "zh": "腹鼓",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "将自己的ＨＰ减少到最大ＨＰ的一半，从而最大限度提高自己的攻击。"
+    },
+    "sludge-bomb": {
+        "zh": "污泥炸弹",
+        "power": 90,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用污泥投掷对手进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "sweet-kiss": {
+        "zh": "天使之吻",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": 75,
+        "pp": 10,
+        "desc": "像天使般可爱地亲吻对手，从而使对手混乱。"
+    },
+    "mud-slap": {
+        "zh": "掷泥",
+        "power": 20,
+        "type": "ground",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手投掷泥巴进行攻击。有时会降低对手的命中率。"
+    },
+    "mach-punch": {
+        "zh": "音速拳",
+        "power": 40,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "以迅雷不及掩耳之势出拳。必定能够先制攻击。"
+    },
+    "feint-attack": {
+        "zh": "出奇一击",
+        "power": 60,
+        "type": "dark",
+        "cls": "physical",
+        "acc": null,
+        "pp": 20,
+        "desc": "悄悄地靠近对手，趁其不备进行殴打。攻击必定会命中。"
+    },
+    "zap-cannon": {
+        "zh": "电磁炮",
+        "power": 120,
+        "type": "electric",
+        "cls": "special",
+        "acc": 50,
+        "pp": 5,
+        "desc": "发射大炮一样的电流进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "octazooka": {
+        "zh": "章鱼桶炮",
+        "power": 65,
+        "type": "water",
+        "cls": "special",
+        "acc": 85,
+        "pp": 10,
+        "desc": "向对手喷射墨汁进行攻击。有时会降低对手的命中率。"
+    },
+    "spikes": {
+        "zh": "撒菱",
+        "power": null,
+        "type": "ground",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "在对手的脚下撒菱，使替换上场的宝可梦受到伤害。"
+    },
+    "destiny-bond": {
+        "zh": "同命",
+        "power": null,
+        "type": "ghost",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "使出招式后，当受到对手攻击陷入昏厥时，对手也会一同昏厥。"
+    },
+    "foresight": {
+        "zh": "识破",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "识别对手的正面，使其一般属性和格斗属性的招式能够命中幽灵属性的对手。"
+    },
+    "perish-song": {
+        "zh": "终焉之歌",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "倾听歌声的宝可梦经过３回合陷入昏厥。替换后效果消失。"
+    },
+    "detect": {
+        "zh": "看穿",
+        "power": null,
+        "type": "fighting",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "完全抵挡所有的攻击。连续使出则容易失败。"
+    },
+    "bone-rush": {
+        "zh": "骨棒乱打",
+        "power": 25,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用手中的骨头殴打对手进行攻击。连续攻击２～５次。"
+    },
+    "lock-on": {
+        "zh": "锁定",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "锁定对手，下次攻击必定会命中。"
+    },
+    "outrage": {
+        "zh": "逆鳞",
+        "power": 120,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在２～３回合内，乱打一气地进行攻击。大闹一番后自己会陷入混乱。"
+    },
+    "sandstorm": {
+        "zh": "沙暴",
+        "power": null,
+        "type": "rock",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在５回合内扬起沙暴，除岩石、地面和钢属性以外的宝可梦，都会受到伤害。"
+    },
+    "icy-wind": {
+        "zh": "冰冻之风",
+        "power": 55,
+        "type": "ice",
+        "cls": "special",
+        "acc": 95,
+        "pp": 15,
+        "desc": "将结冰的冷气吹向对手进行攻击。会降低对手的速度。"
+    },
+    "rollout": {
+        "zh": "滚动",
+        "power": 30,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 20,
+        "desc": "在５回合内连续滚动攻击对手。招式每次击中，威力就会提高。"
+    },
+    "giga-drain": {
+        "zh": "终极吸取",
+        "power": 75,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "吸取对手的养分进行攻击。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "endure": {
+        "zh": "挺住",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "即使受到攻击，也至少会留下１ＨＰ。连续使出则容易失败。"
+    },
+    "steel-wing": {
+        "zh": "钢翼",
+        "power": 70,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 25,
+        "desc": "用坚硬的翅膀敲打对手进行攻击。有时会提高自己的防御。"
+    },
+    "false-swipe": {
+        "zh": "点到为止",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 40,
+        "desc": "对手的ＨＰ至少会留下１ＨＰ。"
+    },
+    "sleep-talk": {
+        "zh": "梦话",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在自己睡觉时，随机使出自己学会的招式进行攻击。"
+    },
+    "fury-cutter": {
+        "zh": "连斩",
+        "power": 40,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 20,
+        "desc": "用镰刀或爪子等切斩对手进行攻击。连续击中，威力就会提高。"
+    },
+    "swagger": {
+        "zh": "虚张声势",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 85,
+        "pp": 15,
+        "desc": "激怒对手，使其混乱。因为愤怒，对手的攻击会大幅提高。"
+    },
+    "heal-bell": {
+        "zh": "治愈铃声",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "让同伴听舒适的铃音，从而治愈我方全员的异常状态。"
+    },
+    "spark": {
+        "zh": "电光",
+        "power": 65,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "让电流覆盖全身，猛撞向对手进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "charm": {
+        "zh": "撒娇",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "可爱地凝视，诱使对手疏忽大意，从而大幅降低对手的攻击。"
+    },
+    "mean-look": {
+        "zh": "黑色目光",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "用好似要勾人心魂的黑色目光一动不动地凝视对手，使其无法从战斗中逃走。"
+    },
+    "present": {
+        "zh": "礼物",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "给予对手礼物，有时会回复对手的ＨＰ，有时会给予伤害。"
+    },
+    "return": {
+        "zh": "报恩",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "为了训练家而全力攻击对手。亲密度越高，威力越大。"
+    },
+    "attract": {
+        "zh": "迷人",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "让异性的对手着迷，从而使其无法使出招式。"
+    },
+    "pain-split": {
+        "zh": "分担痛楚",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "将自己的ＨＰ和对手的ＨＰ相加，然后自己和对手友好地平分。"
+    },
+    "milk-drink": {
+        "zh": "喝牛奶",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "喝下美味的牛奶，从而回复自己最大ＨＰ的一半。"
+    },
+    "frustration": {
+        "zh": "迁怒",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "为了发泄不满而全力攻击对手。亲密度越低，威力越大。"
+    },
+    "safeguard": {
+        "zh": "神秘守护",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 25,
+        "desc": "在５回合内被神奇的力量守护，从而不会陷入异常状态。"
+    },
+    "sacred-fire": {
+        "zh": "神圣之火",
+        "power": 100,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 5,
+        "desc": "用神秘的火焰烧尽对手进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "magnitude": {
+        "zh": "震级",
+        "power": null,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "晃动地面，攻击自己周围所有的宝可梦。威力会随机变化。"
+    },
+    "megahorn": {
+        "zh": "超级角击",
+        "power": 120,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 10,
+        "desc": "用坚硬且华丽的角狠狠地刺入对手进行攻击。"
+    },
+    "dragon-breath": {
+        "zh": "龙息",
+        "power": 60,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "将强烈的气息吹向对手进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "baton-pass": {
+        "zh": "接棒",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "和后备宝可梦进行替换。换上的宝可梦会继承自己的能力变化。"
+    },
+    "encore": {
+        "zh": "再来一次",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 5,
+        "desc": "让对手再来一次。使对手最近使用的招式在３回合内重复使用。"
+    },
+    "dynamic-punch": {
+        "zh": "爆裂拳",
+        "power": 100,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 50,
+        "pp": 5,
+        "desc": "使出浑身力气出拳进行攻击。必定会使对手混乱。"
+    },
+    "pursuit": {
+        "zh": "追打",
+        "power": 40,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "当对手替换宝可梦时，可以给予对手２倍伤害进行攻击。"
+    },
+    "rapid-spin": {
+        "zh": "高速旋转",
+        "power": 50,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 40,
+        "desc": "通过旋转来攻击对手。可以摆脱绑紧、紧束、寄生种子等招式。"
+    },
+    "sweet-scent": {
+        "zh": "甜甜香气",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用香气大幅降低对手的闪避率。"
+    },
+    "vital-throw": {
+        "zh": "借力摔",
+        "power": 70,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "无视对手的速度，能够先制攻击。如果对手没有使出招式，则会失败。"
+    },
+    "iron-tail": {
+        "zh": "铁尾",
+        "power": 100,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 75,
+        "pp": 15,
+        "desc": "使用坚硬的尾巴摔打对手进行攻击。有时会降低对手的防御。"
+    },
+    "metal-claw": {
+        "zh": "金属爪",
+        "power": 50,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 35,
+        "desc": "用钢铁之爪劈开对手进行攻击。有时会提高自己的攻击。"
+    },
+    "morning-sun": {
+        "zh": "晨光",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "回复自己最大ＨＰ的一半。回复量会随天气变化。"
+    },
+    "hidden-power": {
+        "zh": "觉醒力量",
+        "power": 60,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "招式的属性和威力会随个体值变化而变化。"
+    },
+    "synthesis": {
+        "zh": "光合作用",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "回复自己最大ＨＰ的一半。回复量会随天气变化。"
+    },
+    "rain-dance": {
+        "zh": "求雨",
+        "power": null,
+        "type": "water",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "在５回合内一直降雨，从而提高水属性的招式威力，降低火属性的招式威力。"
+    },
+    "moonlight": {
+        "zh": "月光",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "回复自己最大ＨＰ的一半。回复量会随天气变化。"
+    },
+    "psych-up": {
+        "zh": "自我暗示",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "向自己施以自我暗示，将自己的能力变化变得和对手一样。"
+    },
+    "sunny-day": {
+        "zh": "大晴天",
+        "power": null,
+        "type": "fire",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "在５回合内阳光变得强烈，从而提高火属性的招式威力，降低水属性的招式威力。"
+    },
+    "shadow-ball": {
+        "zh": "暗影球",
+        "power": 80,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "投掷一团黑影进行攻击。有时会降低对手的特防。"
+    },
+    "ancient-power": {
+        "zh": "原始之力",
+        "power": 60,
+        "type": "rock",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用原始之力进行攻击。有时会让自己的所有能力提高。"
+    },
+    "extreme-speed": {
+        "zh": "神速",
+        "power": 80,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "以迅雷不及掩耳之势猛撞向对手进行攻击。必定能够先制攻击。"
+    },
+    "twister": {
+        "zh": "龙卷风",
+        "power": 40,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "兴起龙卷风，将对手卷入进行攻击。有时会使对手畏缩。"
+    },
+    "crunch": {
+        "zh": "咬碎",
+        "power": 80,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用利牙咬碎对手进行攻击。有时会降低对手的防御。"
+    },
+    "rock-smash": {
+        "zh": "碎岩",
+        "power": 40,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用拳头进行攻击。有时会降低对手的防御。"
+    },
+    "mirror-coat": {
+        "zh": "镜面反射",
+        "power": null,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "从对手那里受到特殊攻击的伤害将以２倍返还给同一个对手。"
+    },
+    "beat-up": {
+        "zh": "围攻",
+        "power": null,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "我方全员进行攻击。同行的宝可梦越多，招式的攻击次数越多。"
+    },
+    "uproar": {
+        "zh": "吵闹",
+        "power": 90,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在３回合内，用吵闹的噪音进行攻击。在此期间，双方都无法睡觉。"
+    },
+    "future-sight": {
+        "zh": "预知未来",
+        "power": 120,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在使用招式２回合后，向对手发送一团念力进行攻击。"
+    },
+    "spit-up": {
+        "zh": "喷出",
+        "power": null,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将积蓄的力量撞向对手进行攻击。积蓄得越多，威力越大。"
+    },
+    "cross-chop": {
+        "zh": "十字劈",
+        "power": 100,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 80,
+        "pp": 5,
+        "desc": "用两手呈十字劈打对手进行攻击。容易击中要害。"
+    },
+    "swallow": {
+        "zh": "吞下",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "将积蓄的力量吞下，从而回复自己的ＨＰ。积蓄得越多，回复越大。"
+    },
+    "fake-out": {
+        "zh": "击掌奇袭",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "进行先制攻击，使对手畏缩。要在出场后立刻使出才能成功。"
+    },
+    "hail": {
+        "zh": "冰雹",
+        "power": null,
+        "type": "ice",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在５回合内一直降冰雹，除冰属性的宝可梦以外，都会受到伤害。"
+    },
+    "stockpile": {
+        "zh": "蓄力",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "积蓄力量，提高自己的防御和特防。最多积蓄３次。"
+    },
+    "flatter": {
+        "zh": "吹捧",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "吹捧对手，使其混乱。同时还会提高对手的特攻。"
+    },
+    "torment": {
+        "zh": "无理取闹",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "无理取闹，使对手不能连续使出相同的招式。"
+    },
+    "memento": {
+        "zh": "临别礼物",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "虽然会使自己陷入昏厥，但是会大幅降低对手的攻击和特攻。"
+    },
+    "facade": {
+        "zh": "硬撑",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "当自己处于中毒、麻痹、灼伤状态时，使出此招式的话，威力会变成２倍。"
+    },
+    "smelling-salts": {
+        "zh": "清醒",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "攻击处于混乱状态的对手，威力会变成２倍。如果对手处于睡眠状态，则威力减半。"
+    },
+    "nature-power": {
+        "zh": "自然之力",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "用自然的力量进行攻击。招式的属性会随场地变化。"
+    },
+    "helping-hand": {
+        "zh": "帮助",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "帮助伙伴宝可梦。被帮助的宝可梦，其招式威力会提高。"
+    },
+    "follow-me": {
+        "zh": "看我嘛",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "向对手展示自己，将所有攻击吸引到自己身上。"
+    },
+    "taunt": {
+        "zh": "挑衅",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "使对手愤怒。在３回合内让对手只能使出给予伤害的招式。"
+    },
+    "wish": {
+        "zh": "祈愿",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在下一回合，回复自己或者同伴最大ＨＰ的一半。"
+    },
+    "role-play": {
+        "zh": "扮演",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "扮演对手，将自己的特性变成和对手相同的特性。"
+    },
+    "charge": {
+        "zh": "充电",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "提高自己的特防。如果使出下回合的电属性招式，威力会变成２倍。"
+    },
+    "superpower": {
+        "zh": "蛮力",
+        "power": 120,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "发挥惊人的力量进行攻击。自己的攻击和防御会降低。"
+    },
+    "trick": {
+        "zh": "戏法",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "抓住对手的空隙，交换自己和对手的持有物。"
+    },
+    "revenge": {
+        "zh": "报复",
+        "power": 60,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "如果受到对手的攻击，就可以先制攻击，并且威力会变成２倍。"
+    },
+    "ingrain": {
+        "zh": "扎根",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "在大地上扎根，每回合回复自己的ＨＰ。因为扎根，就不能替换宝可梦。"
+    },
+    "recycle": {
+        "zh": "回收利用",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "使战斗中已经使用的自己的携带物品再生，可以再次使用。"
+    },
+    "assist": {
+        "zh": "借助",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "借助伙伴宝可梦的力量，随机使出同伴学会的招式。"
+    },
+    "magic-coat": {
+        "zh": "魔法反射",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "将对手使出的变化招式反弹回去。"
+    },
+    "focus-punch": {
+        "zh": "真气拳",
+        "power": 150,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "集中精神出拳。在招式使出前若受到攻击则会失败。"
+    },
+    "yawn": {
+        "zh": "哈欠",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "打个哈欠，使对手在下一回合陷入睡眠状态。"
+    },
+    "eruption": {
+        "zh": "喷火",
+        "power": 150,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "将愤怒喷向对手进行攻击。自己的ＨＰ越少，招式的威力越小。"
+    },
+    "knock-off": {
+        "zh": "拍落",
+        "power": 65,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "拍落对手的持有物，使其在战斗结束前无法使用。"
+    },
+    "imprison": {
+        "zh": "封印",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "封印对手，使其无法使出和自己相同的招式。"
+    },
+    "snatch": {
+        "zh": "抢夺",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "抢夺对手将要使出的回复招式或能力提高招式，自己来使用。"
+    },
+    "heat-wave": {
+        "zh": "热风",
+        "power": 95,
+        "type": "fire",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "将炎热的气息吹向对手进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "brick-break": {
+        "zh": "劈瓦",
+        "power": 75,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "将手刀猛烈地劈向对手进行攻击。可以破坏光墙和反射壁等。"
+    },
+    "will-o-wisp": {
+        "zh": "鬼火",
+        "power": null,
+        "type": "fire",
+        "cls": "status",
+        "acc": 85,
+        "pp": 15,
+        "desc": "放出怪异的火焰，从而让对手陷入灼伤状态。"
+    },
+    "whirlpool": {
+        "zh": "潮旋",
+        "power": 35,
+        "type": "water",
+        "cls": "special",
+        "acc": 85,
+        "pp": 15,
+        "desc": "将对手困在激烈的水流旋涡中，在４～５回合内进行攻击。"
+    },
+    "secret-power": {
+        "zh": "秘密之力",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "根据所在场所不同，招式的追加效果也会不同。"
+    },
+    "skill-swap": {
+        "zh": "特性互换",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力互换自己和对手的特性。"
+    },
+    "endeavor": {
+        "zh": "蛮干",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "给予伤害，使对手的ＨＰ变得和自己的ＨＰ一样。"
+    },
+    "arm-thrust": {
+        "zh": "猛推",
+        "power": 15,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用双手猛推对手进行攻击。连续攻击２～５次。"
+    },
+    "camouflage": {
+        "zh": "保护色",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "根据所在场所不同，改变自己的属性。"
+    },
+    "refresh": {
+        "zh": "焕然一新",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "让身体休息，治愈自己所有的异常状态。"
+    },
+    "dive": {
+        "zh": "潜水",
+        "power": 80,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合潜入水中，第２回合浮上来进行攻击。"
+    },
+    "mist-ball": {
+        "zh": "薄雾球",
+        "power": 95,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用围绕雾气的球攻击对手。有时会降低对手的特攻。"
+    },
+    "tail-glow": {
+        "zh": "萤火",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "让身体发出微光，从而大幅提高自己的特攻。"
+    },
+    "grudge": {
+        "zh": "怨念",
+        "power": null,
+        "type": "ghost",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "当受到对手攻击而陷入昏厥时，会使对手最后使用的招式的ＰＰ减少。"
+    },
+    "feather-dance": {
+        "zh": "羽毛舞",
+        "power": null,
+        "type": "flying",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "撒出羽毛，缠住对手的身体。大幅降低对手的攻击。"
+    },
+    "blaze-kick": {
+        "zh": "火焰踢",
+        "power": 85,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "使出燃烧的飞踢攻击对手。有时会让对手陷入灼伤状态。容易击中要害。"
+    },
+    "mud-sport": {
+        "zh": "玩泥巴",
+        "power": null,
+        "type": "ground",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "在５回合内，让地面变成泥巴，从而降低电属性招式的威力。"
+    },
+    "slack-off": {
+        "zh": "偷懒",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "偷懒休息，从而回复自己最大ＨＰ的一半。"
+    },
+    "needle-arm": {
+        "zh": "尖刺臂",
+        "power": 60,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用长满尖刺的手臂抽打对手进行攻击。有时会使对手陷入中毒状态。"
+    },
+    "crush-claw": {
+        "zh": "撕裂爪",
+        "power": 75,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 10,
+        "desc": "用坚硬的爪子撕裂对手进行攻击。有时会降低对手的防御。"
+    },
+    "luster-purge": {
+        "zh": "洁净光芒",
+        "power": 95,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "释放出耀眼的光芒进行攻击。有时会大幅降低对手的特防。"
+    },
+    "poison-fang": {
+        "zh": "剧毒牙",
+        "power": 50,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用有毒的牙咬住对手进行攻击。有时会让对手陷入剧毒状态。"
+    },
+    "teeter-dance": {
+        "zh": "摇晃舞",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "跳起摇晃的舞蹈，使场上所有的宝可梦陷入混乱状态。"
+    },
+    "hyper-voice": {
+        "zh": "巨声",
+        "power": 90,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "给予对手又吵又响的巨大震动进行攻击。"
+    },
+    "blast-burn": {
+        "zh": "爆炸烈焰",
+        "power": 150,
+        "type": "fire",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用爆炸的火焰烧尽对手进行攻击。下一回合自己将无法动弹。"
+    },
+    "astonish": {
+        "zh": "惊吓",
+        "power": 30,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用尖叫声惊吓对手进行攻击。有时会使对手畏缩。"
+    },
+    "meteor-mash": {
+        "zh": "彗星拳",
+        "power": 90,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "使出彗星般的拳头攻击对手。有时会提高自己的攻击。"
+    },
+    "hydro-cannon": {
+        "zh": "加农水炮",
+        "power": 150,
+        "type": "water",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "向对手喷射水炮进行攻击。下一回合自己将无法动弹。"
+    },
+    "ice-ball": {
+        "zh": "冰球",
+        "power": 30,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 20,
+        "desc": "在５回合内连续攻击对手。招式每次击中，威力就会提高。"
+    },
+    "weather-ball": {
+        "zh": "气象球",
+        "power": 50,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "根据使用时的天气，招式的属性和威力会改变。"
+    },
+    "fake-tears": {
+        "zh": "假哭",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "装哭流泪。使对手不知所措，从而大幅降低对手的特防。"
+    },
+    "air-cutter": {
+        "zh": "空气利刃",
+        "power": 60,
+        "type": "flying",
+        "cls": "special",
+        "acc": 95,
+        "pp": 25,
+        "desc": "用锐利的风切斩对手进行攻击。容易击中要害。"
+    },
+    "odor-sleuth": {
+        "zh": "气味侦测",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "通过 smell 侦测对手，一般属性和格斗属性的招式能够命中幽灵属性的对手。"
+    },
+    "silver-wind": {
+        "zh": "银色旋风",
+        "power": 60,
+        "type": "bug",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "在风中掺入鳞粉攻击对手。有时会提高自己的所有能力。"
+    },
+    "rock-tomb": {
+        "zh": "岩石封锁",
+        "power": 60,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 15,
+        "desc": "投掷岩石进行攻击。封住对手的行动，从而降低速度。"
+    },
+    "overheat": {
+        "zh": "过热",
+        "power": 130,
+        "type": "fire",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "使出全力进行攻击。自己的特攻会大幅降低。"
+    },
+    "grass-whistle": {
+        "zh": "草笛",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 55,
+        "pp": 15,
+        "desc": "让对手听笛声，从而陷入睡眠状态。"
+    },
+    "aromatherapy": {
+        "zh": "芳香治疗",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "让同伴闻沁人心脾的香气，从而治愈我方全员的异常状态。"
+    },
+    "tickle": {
+        "zh": "挠痒",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "给对手挠痒，使其发笑，从而降低对手的攻击和防御。"
+    },
+    "water-spout": {
+        "zh": "喷水",
+        "power": 150,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "将大量的水喷向对手进行攻击。自己的ＨＰ越少，招式的威力越小。"
+    },
+    "sky-uppercut": {
+        "zh": "冲天拳",
+        "power": 85,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "用冲向天际的拳头进行攻击。可以击中处于飞翔状态的对手。"
+    },
+    "signal-beam": {
+        "zh": "信号光束",
+        "power": 75,
+        "type": "bug",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "发射神奇的光线进行攻击。有时会使对手混乱。"
+    },
+    "metal-sound": {
+        "zh": "金属音",
+        "power": null,
+        "type": "steel",
+        "cls": "status",
+        "acc": 85,
+        "pp": 40,
+        "desc": "让对手听摩擦金属般刺耳的声音，从而大幅降低对手的特防。"
+    },
+    "extrasensory": {
+        "zh": "神通力",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "发出看不见的神奇力量进行攻击。有时会使对手畏缩。"
+    },
+    "sand-tomb": {
+        "zh": "流沙地狱",
+        "power": 35,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 15,
+        "desc": "将对手困在铺天盖地的沙暴中，在４～５回合内进行攻击。"
+    },
+    "cosmic-power": {
+        "zh": "宇宙力量",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "汲取宇宙中神秘的力量，从而提高自己的防御和特防。"
+    },
+    "bullet-seed": {
+        "zh": "种子机关枪",
+        "power": 25,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "向对手猛烈地发射种子进行攻击。连续攻击２～５次。"
+    },
+    "icicle-spear": {
+        "zh": "冰锥",
+        "power": 25,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "向对手发射冰锥进行攻击。连续攻击２～５次。"
+    },
+    "aerial-ace": {
+        "zh": "燕返",
+        "power": 60,
+        "type": "flying",
+        "cls": "physical",
+        "acc": null,
+        "pp": 20,
+        "desc": "以敏捷的动作戏弄对手后进行切斩。攻击必定会命中。"
+    },
+    "sheer-cold": {
+        "zh": "绝对零度",
+        "power": null,
+        "type": "ice",
+        "cls": "special",
+        "acc": 30,
+        "pp": 5,
+        "desc": "给对手一击昏厥。如果是冰属性以外的宝可梦使用，就会难以命中。"
+    },
+    "iron-defense": {
+        "zh": "铁壁",
+        "power": null,
+        "type": "steel",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "将皮肤变得坚硬如铁，从而大幅提高自己的防御。"
+    },
+    "shadow-punch": {
+        "zh": "暗影拳",
+        "power": 60,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": null,
+        "pp": 20,
+        "desc": "使出混影之拳。攻击必定会命中。"
+    },
+    "block": {
+        "zh": "挡路",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "张开双手进行阻挡，使对手无法从战斗中逃走。"
+    },
+    "mud-shot": {
+        "zh": "泥巴射击",
+        "power": 55,
+        "type": "ground",
+        "cls": "special",
+        "acc": 95,
+        "pp": 15,
+        "desc": "向对手投掷泥块进行攻击。同时降低对手的速度。"
+    },
+    "bounce": {
+        "zh": "弹跳",
+        "power": 85,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 5,
+        "desc": "弹跳到高高的空中，第２回合攻击对手。有时会让对手陷入麻痹状态。"
+    },
+    "dragon-claw": {
+        "zh": "龙爪",
+        "power": 80,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用尖锐的巨爪劈开对手进行攻击。"
+    },
+    "bulk-up": {
+        "zh": "健美",
+        "power": null,
+        "type": "fighting",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "使出全身力气绷紧肌肉，从而提高自己的攻击和防御。"
+    },
+    "frenzy-plant": {
+        "zh": "疯狂植物",
+        "power": 150,
+        "type": "grass",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用大树摔打对手进行攻击。下一回合自己将无法动弹。"
+    },
+    "muddy-water": {
+        "zh": "浊流",
+        "power": 90,
+        "type": "water",
+        "cls": "special",
+        "acc": 85,
+        "pp": 10,
+        "desc": "向对手喷射浑浊的水进行攻击。有时会降低对手的命中率。"
+    },
+    "volt-tackle": {
+        "zh": "伏特攻击",
+        "power": 120,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "让电流覆盖全身猛撞向对手。自己也会受到不小的伤害。有时会让对手陷入麻痹状态。"
+    },
+    "howl": {
+        "zh": "长嚎",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "大声吼叫提高气势，从而提高自己和同伴的攻击。"
+    },
+    "water-sport": {
+        "zh": "玩水",
+        "power": null,
+        "type": "water",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "在５回合内，让周围布满水，从而降低火属性招式的威力。"
+    },
+    "leaf-blade": {
+        "zh": "叶刃",
+        "power": 90,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "像用剑一般，用叶片切斩对手进行攻击。容易击中要害。"
+    },
+    "covet": {
+        "zh": "渴望",
+        "power": 60,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "一边控制对手，一边盗取道具。"
+    },
+    "calm-mind": {
+        "zh": "冥想",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "静心凝神，从而提高自己的特攻和特防。"
+    },
+    "dragon-dance": {
+        "zh": "龙之舞",
+        "power": null,
+        "type": "dragon",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "激烈地跳起神秘且强有力的舞蹈。从而提高自己的攻击和速度。"
+    },
+    "water-pulse": {
+        "zh": "水之波动",
+        "power": 60,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用水的震动攻击对手。有时会使对手混乱。"
+    },
+    "psycho-boost": {
+        "zh": "精神突进",
+        "power": 140,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "使出全力进行攻击。自己的特攻会大幅降低。"
+    },
+    "shock-wave": {
+        "zh": "电击波",
+        "power": 60,
+        "type": "electric",
+        "cls": "special",
+        "acc": null,
+        "pp": 20,
+        "desc": "快速用电击攻击对手。攻击必定会命中。"
+    },
+    "roost": {
+        "zh": "羽栖",
+        "power": null,
+        "type": "flying",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "降到地面，使身体休息。回复自己最大ＨＰ的一半。"
+    },
+    "rock-blast": {
+        "zh": "岩石爆击",
+        "power": 25,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "向对手发射坚硬的岩石进行攻击。连续攻击２～５次。"
+    },
+    "gravity": {
+        "zh": "重力",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "在５回合内，飘浮特性和飞行属性的宝可梦会被地面属性的招式击中。"
+    },
+    "magical-leaf": {
+        "zh": "魔法叶",
+        "power": 60,
+        "type": "grass",
+        "cls": "special",
+        "acc": null,
+        "pp": 20,
+        "desc": "散落可以追踪对手的神奇叶片。攻击必定会命中。"
+    },
+    "miracle-eye": {
+        "zh": "奇迹之眼",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "看破对手的幻影，使超能力属性的招式能够命中恶属性的对手。"
+    },
+    "doom-desire": {
+        "zh": "破灭之愿",
+        "power": 140,
+        "type": "steel",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "使用招式２回合后，会用无数道光辉攻击对手。"
+    },
+    "poison-tail": {
+        "zh": "毒尾",
+        "power": 50,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "用毒尾攻击对手。有时会让对手陷入中毒状态。容易击中要害。"
+    },
+    "wake-up-slap": {
+        "zh": "唤醒巴掌",
+        "power": 70,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "给予睡眠状态的对手伤害。如果对手处于睡眠状态，则会使其醒来。"
+    },
+    "pluck": {
+        "zh": "啄食",
+        "power": 60,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用喙啄食对手进行攻击。如果对手携带树果，就可以吃掉并利用。"
+    },
+    "healing-wish": {
+        "zh": "治愈之愿",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "虽然自己陷入昏厥，但可以治愈后备上场的宝可梦的异常状态以及回复ＨＰ。"
+    },
+    "gyro-ball": {
+        "zh": "陀螺球",
+        "power": null,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "让身体高速旋转并撞击对手。速度比对手越慢，威力越大。"
+    },
+    "hammer-arm": {
+        "zh": "臂锤",
+        "power": 100,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "挥舞强力而沉重的拳头进行攻击。自己的速度会降低。"
+    },
+    "tailwind": {
+        "zh": "顺风",
+        "power": null,
+        "type": "flying",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "刮起猛烈的狂风，在４回合内提高我方全体的速度。"
+    },
+    "metal-burst": {
+        "zh": "金属爆炸",
+        "power": null,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "使出招式后，当受到对手攻击时，会将最后受到的伤害以１.５倍返还给对手。"
+    },
+    "acupressure": {
+        "zh": "点穴",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "通过点穴，提高自己的能力。会随机提高某一项能力。"
+    },
+    "natural-gift": {
+        "zh": "自然之恩",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用携带的树果攻击对手。果实的种类不同，招式的属性和威力也会不同。"
+    },
+    "feint": {
+        "zh": "佯攻",
+        "power": 30,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "能够攻击正在使用守住或看穿等招式的对手。"
+    },
+    "u-turn": {
+        "zh": "急速折返",
+        "power": 70,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "攻击对手后，会快速返回，和后备宝可梦进行替换。"
+    },
+    "assurance": {
+        "zh": "恶意追击",
+        "power": 60,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "如果对手在本回合中受到了伤害，就可以先制攻击，并且威力会变成２倍。"
+    },
+    "embargo": {
+        "zh": "查封",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "查封对手，使其在５回合内无法使用携带物品。"
+    },
+    "psycho-shift": {
+        "zh": "精神转移",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用超能力将对手的中毒、麻痹、灼伤状态转移给自己。"
+    },
+    "power-trick": {
+        "zh": "力量戏法",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力互换自己和对手的攻击和防御。"
+    },
+    "fling": {
+        "zh": "投掷",
+        "power": null,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "快速投掷携带的物品攻击对手。威力会根据物品的种类变化。"
+    },
+    "trump-card": {
+        "zh": "王牌",
+        "power": null,
+        "type": "normal",
+        "cls": "special",
+        "acc": null,
+        "pp": 5,
+        "desc": "王牌招式的PP越少，招式的威力越大。"
+    },
+    "gastro-acid": {
+        "zh": "胃液",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将胃液吐向对手。使对手的特性无效。"
+    },
+    "heal-block": {
+        "zh": "回复封锁",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "在５回合内，利用超能力封锁对手的回复招式。"
+    },
+    "close-combat": {
+        "zh": "近身战",
+        "power": 120,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "放弃防守，向对手进行肉搏战。自己的防御和特防会降低。"
+    },
+    "lucky-chant": {
+        "zh": "幸运咒语",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "在５回合内，我方不会受到击中要害的攻击。"
+    },
+    "payback": {
+        "zh": "以牙还牙",
+        "power": 50,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "如果受到对手的攻击，就可以先制攻击，并且威力会变成２倍。"
+    },
+    "brine": {
+        "zh": "盐水",
+        "power": 65,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "当对手的ＨＰ一半以下时，招式的威力会变成２倍。"
+    },
+    "wring-out": {
+        "zh": "绞紧",
+        "power": null,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用力勒紧对手进行攻击。对手的ＨＰ越多，招式的威力越小。"
+    },
+    "punishment": {
+        "zh": "惩罚",
+        "power": null,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "攻击对手。对手的能力提高得越多，招式的威力越大。"
+    },
+    "me-first": {
+        "zh": "抢先一步",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "如果对手在本回合使出了先制招式，就可以抢先使出相同的招式。"
+    },
+    "guard-swap": {
+        "zh": "防守互换",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力互换自己和对手的防御和特防。"
+    },
+    "power-swap": {
+        "zh": "力量互换",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力互换自己和对手的攻击和特攻。"
+    },
+    "worry-seed": {
+        "zh": "烦恼种子",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将烦人的种子种在对手身上，使其特性变成不眠。"
+    },
+    "sucker-punch": {
+        "zh": "突袭",
+        "power": 70,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "可以对对手先制攻击。如果对手没有使出攻击招式，则会失败。"
+    },
+    "force-palm": {
+        "zh": "发劲",
+        "power": 60,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手的身体发出冲击波进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "flare-blitz": {
+        "zh": "闪焰冲锋",
+        "power": 120,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "让火焰覆盖全身猛撞向对手。自己也会受到不小的伤害。"
+    },
+    "heart-swap": {
+        "zh": "心灵互换",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力互换自己和对手的所有能力变化。"
+    },
+    "aqua-ring": {
+        "zh": "水流环",
+        "power": null,
+        "type": "water",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "用水流围绕自己的身体，在每回合回复自己的ＨＰ。"
+    },
+    "dark-pulse": {
+        "zh": "恶之波动",
+        "power": 80,
+        "type": "dark",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "从眼中放出充满恶意的恐怖光线进行攻击。有时会使对手畏缩。"
+    },
+    "toxic-spikes": {
+        "zh": "毒菱",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "在对手的脚下撒毒菱，使替换上场的宝可梦陷入中毒状态。"
+    },
+    "aura-sphere": {
+        "zh": "波导弹",
+        "power": 80,
+        "type": "fighting",
+        "cls": "special",
+        "acc": null,
+        "pp": 20,
+        "desc": "从体内产生出波导之力，然后向对手发出。攻击必定会命中。"
+    },
+    "copycat": {
+        "zh": "仿效",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "模仿对手最后使用的招式，自己也使用相同招式。"
+    },
+    "poison-jab": {
+        "zh": "毒击",
+        "power": 80,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用带毒的触手或手臂刺入对手。有时会让对手陷入中毒状态。"
+    },
+    "night-slash": {
+        "zh": "暗袭要害",
+        "power": 70,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "抓住瞬间的空隙切斩对手。容易击中要害。"
+    },
+    "rock-polish": {
+        "zh": "岩石打磨",
+        "power": null,
+        "type": "rock",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "打磨自己的岩石，从而提高自己的速度。"
+    },
+    "last-resort": {
+        "zh": "珍藏",
+        "power": 140,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "当其他招式全部使用后，才能使出此招式。"
+    },
+    "seed-bomb": {
+        "zh": "种子炸弹",
+        "power": 80,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "将外壳坚硬的大种子砸向对手进行攻击。"
+    },
+    "x-scissor": {
+        "zh": "十字剪",
+        "power": 80,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "将镰刀或爪子像十字架般交叉，切斩对手进行攻击。"
+    },
+    "bug-buzz": {
+        "zh": "虫鸣",
+        "power": 90,
+        "type": "bug",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "让身体振动发出音波进行攻击。有时会降低对手的特防。"
+    },
+    "aqua-tail": {
+        "zh": "水流尾",
+        "power": 90,
+        "type": "water",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "如惊涛骇浪般挥动大尾巴攻击对手。"
+    },
+    "magnet-rise": {
+        "zh": "电磁飘浮",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用电气产生的磁力浮在空中。在５回合内可以飘浮。"
+    },
+    "dragon-pulse": {
+        "zh": "龙之波动",
+        "power": 85,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "从大大的口中掀起冲击波攻击对手。"
+    },
+    "power-gem": {
+        "zh": "力量宝石",
+        "power": 80,
+        "type": "rock",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "发射如宝石般闪耀的光芒攻击对手。"
+    },
+    "energy-ball": {
+        "zh": "能量球",
+        "power": 90,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "发射从自然收集的生命力量。有时会降低对手的特防。"
+    },
+    "drain-punch": {
+        "zh": "吸取拳",
+        "power": 75,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用拳头吸取对手的力量。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "earth-power": {
+        "zh": "大地之力",
+        "power": 90,
+        "type": "ground",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手脚下释放出大地之力。有时会降低对手的特防。"
+    },
+    "brave-bird": {
+        "zh": "勇鸟猛攻",
+        "power": 120,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "收拢翅膀，通过低空飞行突击对手。自己也会受到不小的伤害。"
+    },
+    "dragon-rush": {
+        "zh": "龙之俯冲",
+        "power": 100,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 75,
+        "pp": 10,
+        "desc": "让充满恐惧的杀气笼罩对手，然后进行撞击。有时会使对手畏缩。"
+    },
+    "air-slash": {
+        "zh": "空气斩",
+        "power": 75,
+        "type": "flying",
+        "cls": "special",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用连天空也能劈开的空气之刃进行攻击。有时会使对手畏缩。"
+    },
+    "switcheroo": {
+        "zh": "掉包",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用非常巧妙的手法，交换自己和对手的持有物。"
+    },
+    "focus-blast": {
+        "zh": "真气弹",
+        "power": 120,
+        "type": "fighting",
+        "cls": "special",
+        "acc": 70,
+        "pp": 5,
+        "desc": "提高气势，释放出全部力量。有时会降低对手的特防。"
+    },
+    "nasty-plot": {
+        "zh": "诡计",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "谋划诡计，激活头脑。大幅提高自己的特攻。"
+    },
+    "giga-impact": {
+        "zh": "终极冲击",
+        "power": 150,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 5,
+        "desc": "使出全力进行攻击。下一回合自己将无法动弹。"
+    },
+    "bullet-punch": {
+        "zh": "子弹拳",
+        "power": 40,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "向对手使出如子弹般快速而坚硬的拳头。必定能够先制攻击。"
+    },
+    "vacuum-wave": {
+        "zh": "真空波",
+        "power": 40,
+        "type": "fighting",
+        "cls": "special",
+        "acc": 100,
+        "pp": 30,
+        "desc": "挥动拳头，掀起真空波。必定能够先制攻击。"
+    },
+    "thunder-fang": {
+        "zh": "雷电牙",
+        "power": 65,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用蓄满电流的牙咬住对手进行攻击。有时会使对手畏缩或陷入麻痹状态。"
+    },
+    "shadow-sneak": {
+        "zh": "影子偷袭",
+        "power": 40,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "伸长影子，从对手的背后进行攻击。必定能够先制攻击。"
+    },
+    "ice-shard": {
+        "zh": "冰砾",
+        "power": 40,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 30,
+        "desc": "瞬间制作冰块，快速地扔向对手。必定能够先制攻击。"
+    },
+    "shadow-claw": {
+        "zh": "暗影爪",
+        "power": 70,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用影子做成的爪子切斩对手进行攻击。容易击中要害。"
+    },
+    "ice-fang": {
+        "zh": "冰冻牙",
+        "power": 65,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用藏有冷气的牙咬住对手进行攻击。有时会使对手畏缩或陷入冰冻状态。"
+    },
+    "psycho-cut": {
+        "zh": "精神利刃",
+        "power": 70,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用实体化的心之利刃劈开对手。容易击中要害。"
+    },
+    "mud-bomb": {
+        "zh": "泥巴炸弹",
+        "power": 65,
+        "type": "ground",
+        "cls": "special",
+        "acc": 85,
+        "pp": 10,
+        "desc": "向对手投掷泥块进行攻击。有时会降低对手的命中率。"
+    },
+    "fire-fang": {
+        "zh": "火焰牙",
+        "power": 65,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用覆盖着火焰的牙咬住对手进行攻击。有时会使对手畏缩或陷入灼伤状态。"
+    },
+    "rock-climb": {
+        "zh": "攀岩",
+        "power": 90,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 20,
+        "desc": "发动猛烈的气势进行攻击。"
+    },
+    "avalanche": {
+        "zh": "雪崩",
+        "power": 60,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "如果受到对手的攻击，就可以给予对手２倍伤害进行攻击。"
+    },
+    "defog": {
+        "zh": "清除浓雾",
+        "power": null,
+        "type": "flying",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "用强风吹飞对手的屏障效果，或者降低对手的闪避率。"
+    },
+    "discharge": {
+        "zh": "放电",
+        "power": 80,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用耀眼的电流攻击自己周围所有的宝可梦。有时会让对手陷入麻痹状态。"
+    },
+    "trick-room": {
+        "zh": "戏法空间",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "创造反转空间，在５回合内，速度慢的宝可梦可以先行动。"
+    },
+    "zen-headbutt": {
+        "zh": "意念头锤",
+        "power": 80,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "将思念的力量集中在前额进行攻击。有时会使对手畏缩。"
+    },
+    "draco-meteor": {
+        "zh": "流星群",
+        "power": 130,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "从天空中降落陨石，攻击对手。自己的特攻会大幅降低。"
+    },
+    "flash-cannon": {
+        "zh": "加农光炮",
+        "power": 80,
+        "type": "steel",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将光芒聚集在一点，形成光炮进行攻击。有时会降低对手的特防。"
+    },
+    "leaf-storm": {
+        "zh": "飞叶风暴",
+        "power": 130,
+        "type": "grass",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用尖尖的叶片向对手卷起风暴。自己的特攻会大幅降低。"
+    },
+    "lava-plume": {
+        "zh": "喷烟",
+        "power": 80,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "将围绕火焰的烟雾喷向对手进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "power-whip": {
+        "zh": "强力鞭打",
+        "power": 120,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 10,
+        "desc": "激烈地挥舞青藤或触手摔打对手进行攻击。"
+    },
+    "mirror-shot": {
+        "zh": "镜光射击",
+        "power": 65,
+        "type": "steel",
+        "cls": "special",
+        "acc": 85,
+        "pp": 10,
+        "desc": "将光芒聚集在一点，形成光弹进行攻击。有时会降低对手的命中率。"
+    },
+    "gunk-shot": {
+        "zh": "垃圾射击",
+        "power": 120,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 80,
+        "pp": 5,
+        "desc": "将垃圾投向对手进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "iron-head": {
+        "zh": "铁头",
+        "power": 80,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用钢铁般坚硬的头部进行攻击。有时会使对手畏缩。"
+    },
+    "captivate": {
+        "zh": "诱惑",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "让异性对手着迷，从而大幅降低对手的特攻。"
+    },
+    "cross-poison": {
+        "zh": "十字毒刃",
+        "power": 70,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用毒刃切斩对手。有时会让对手陷入中毒状态。容易击中要害。"
+    },
+    "stone-edge": {
+        "zh": "尖石攻击",
+        "power": 100,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 80,
+        "pp": 5,
+        "desc": "用尖尖的岩石刺入对手进行攻击。容易击中要害。"
+    },
+    "magnet-bomb": {
+        "zh": "磁铁炸弹",
+        "power": 60,
+        "type": "steel",
+        "cls": "physical",
+        "acc": null,
+        "pp": 20,
+        "desc": "发射吸住对手的钢铁炸弹。攻击必定会命中。"
+    },
+    "rock-wrecker": {
+        "zh": "岩石炮",
+        "power": 150,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 5,
+        "desc": "将巨大的岩石砸向对手进行攻击。下一回合自己将无法动弹。"
+    },
+    "stealth-rock": {
+        "zh": "隐形岩",
+        "power": null,
+        "type": "rock",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "在对手周围围上岩石，使替换上场的宝可梦受到伤害。"
+    },
+    "judgment": {
+        "zh": "制裁光砾",
+        "power": 100,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手放出无数的光弹进行攻击。招式的属性会随携带的石板变化。"
+    },
+    "grass-knot": {
+        "zh": "打草结",
+        "power": null,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用草缠住对手进行攻击。对手越重，威力越大。"
+    },
+    "chatter": {
+        "zh": "喋喋不休",
+        "power": 65,
+        "type": "flying",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "隔音并喋喋不休地吵闹。使对手混乱。"
+    },
+    "wood-hammer": {
+        "zh": "木槌",
+        "power": 120,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用坚硬的木头猛撞向对手进行攻击。自己也会受到不小的伤害。"
+    },
+    "aqua-jet": {
+        "zh": "水流喷射",
+        "power": 40,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "以迅雷不及掩耳之势扑向对手。必定能够先制攻击。"
+    },
+    "head-smash": {
+        "zh": "双刃头锤",
+        "power": 150,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 80,
+        "pp": 5,
+        "desc": "用坚硬的头部猛撞向对手进行攻击。自己也会受到不小的伤害。"
+    },
+    "defend-order": {
+        "zh": "防御指令",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "让虫宝可梦听从指令，从而提高自己的防御和特防。"
+    },
+    "double-hit": {
+        "zh": "二连击",
+        "power": 35,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用尾巴等连续攻击对手２次。"
+    },
+    "spacial-rend": {
+        "zh": "亚空裂斩",
+        "power": 100,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 95,
+        "pp": 5,
+        "desc": "将空间撕成碎片，切斩对手进行攻击。容易击中要害。"
+    },
+    "lunar-dance": {
+        "zh": "新月舞",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "虽然自己陷入昏厥，但可以治愈后备上场的宝可梦的异常状态以及回复ＨＰ。"
+    },
+    "dark-void": {
+        "zh": "暗黑洞",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 50,
+        "pp": 10,
+        "desc": "将对手强制拖入黑暗的世界，从而让对手陷入睡眠状态。"
+    },
+    "bug-bite": {
+        "zh": "虫咬",
+        "power": 60,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "咬住对手进行攻击。如果对手携带树果，就可以吃掉并利用。"
+    },
+    "charge-beam": {
+        "zh": "充电光束",
+        "power": 50,
+        "type": "electric",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "向对手发射电击光束。有时会提高自己的特攻。"
+    },
+    "attack-order": {
+        "zh": "攻击指令",
+        "power": 90,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "让虫宝可梦听从指令，进行攻击。容易击中要害。"
+    },
+    "magma-storm": {
+        "zh": "熔岩风暴",
+        "power": 100,
+        "type": "fire",
+        "cls": "special",
+        "acc": 75,
+        "pp": 5,
+        "desc": "将对手困在熊熊燃烧的火焰中，在４～５回合内进行攻击。"
+    },
+    "seed-flare": {
+        "zh": "种子闪光",
+        "power": 120,
+        "type": "grass",
+        "cls": "special",
+        "acc": 85,
+        "pp": 5,
+        "desc": "让种子在对手周围炸裂，释放出耀眼的光芒进行攻击。有时会大幅降低对手的特防。"
+    },
+    "heal-order": {
+        "zh": "回复指令",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "让虫宝可梦听从指令，回复自己最大ＨＰ的一半。"
+    },
+    "shadow-force": {
+        "zh": "暗影潜袭",
+        "power": 120,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "第１回合消失于影子中，第２回合攻击对手。"
+    },
+    "crush-grip": {
+        "zh": "捏碎",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用力勒紧对手进行攻击。对手的ＨＰ越多，招式的威力越大。"
+    },
+    "ominous-wind": {
+        "zh": "奇异之风",
+        "power": 60,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "吹起不可思议的怪风进行攻击。有时会提高自己的所有能力。"
+    },
+    "power-split": {
+        "zh": "力量平分",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力将自己和对手的攻击和特攻相加，然后友好地平分。"
+    },
+    "guard-split": {
+        "zh": "防守平分",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力将自己和对手的防御和特防相加，然后友好地平分。"
+    },
+    "roar-of-time": {
+        "zh": "时光咆哮",
+        "power": 150,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "释放出扭曲时间般的强大力量进行攻击。下一回合自己将无法动弹。"
+    },
+    "venoshock": {
+        "zh": "毒液冲击",
+        "power": 65,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将特殊的毒液泼向对手。如果对手处于中毒状态，威力会变成２倍。"
+    },
+    "wonder-room": {
+        "zh": "奇妙空间",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "创造反转空间，在５回合内，宝可梦的防御和特防互换。"
+    },
+    "hone-claws": {
+        "zh": "磨爪",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "将爪子磨得更加锋利。提高自己的攻击和命中率。"
+    },
+    "autotomize": {
+        "zh": "身体轻量化",
+        "power": null,
+        "type": "steel",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "削减自己的体重，从而大幅提高自己的速度。"
+    },
+    "wide-guard": {
+        "zh": "广域防守",
+        "power": null,
+        "type": "rock",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在１回合内防御对手的全体攻击。"
+    },
+    "telekinesis": {
+        "zh": "意念移物",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "用超能力浮起对手。使对手容易受到地面属性以外招式的攻击。"
+    },
+    "psyshock": {
+        "zh": "精神冲击",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将神奇的念波实体化进行攻击。对手的物理防御越高，伤害越大。"
+    },
+    "magic-room": {
+        "zh": "魔法空间",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "创造反转空间，在５回合内，宝可梦的携带物品效果消失。"
+    },
+    "storm-throw": {
+        "zh": "山岚摔",
+        "power": 60,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手使出强烈的摔投。攻击必定会击中要害。"
+    },
+    "smack-down": {
+        "zh": "击落",
+        "power": 50,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "投掷岩石，使对手掉落在地面上。"
+    },
+    "sludge-wave": {
+        "zh": "污泥波",
+        "power": 95,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用污泥波攻击自己周围所有的宝可梦。有时会让对手陷入中毒状态。"
+    },
+    "quiver-dance": {
+        "zh": "蝶舞",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "轻巧地跳起神秘而又美丽的舞蹈。提高自己的特攻、特防和速度。"
+    },
+    "heavy-slam": {
+        "zh": "重磅冲撞",
+        "power": null,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用沉重的身体撞向对手进行攻击。自己比对手越重，威力越大。"
+    },
+    "coil": {
+        "zh": "盘蜷",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "盘蜷身体，从而提高自己的攻击、防御和命中率。"
+    },
+    "soak": {
+        "zh": "浸水",
+        "power": null,
+        "type": "water",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "将水浇在对手身上，使其变成水属性。"
+    },
+    "synchronoise": {
+        "zh": "同步干扰",
+        "power": 120,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用神奇的电波攻击自己周围所有的宝可梦。与对手属性相同时，威力会变成２倍。"
+    },
+    "flame-burst": {
+        "zh": "烈焰溅射",
+        "power": 70,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手发射火焰进行攻击。在击中后，还会给周围的宝可梦造成伤害。"
+    },
+    "acid-spray": {
+        "zh": "酸液炸弹",
+        "power": 40,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "喷出强酸进行攻击。会大幅降低对手的特防。"
+    },
+    "low-sweep": {
+        "zh": "下盘踢",
+        "power": 65,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "以敏捷的动作瞄准对手的脚进行踢击。从而降低对手的速度。"
+    },
+    "foul-play": {
+        "zh": "欺诈",
+        "power": 95,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "利用对手的力量进行攻击。会用对手的攻击代替自己的攻击来计算伤害。"
+    },
+    "rage-powder": {
+        "zh": "愤怒粉",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "将令人烦躁的粉末撒在自己身上，使对手的攻击全部集中到自己身上。"
+    },
+    "electro-ball": {
+        "zh": "电球",
+        "power": null,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用电气团攻击对手。自己比对手越快，威力越大。"
+    },
+    "simple-beam": {
+        "zh": "单纯光束",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手发送谜之光线。使对手的特性变成单纯。"
+    },
+    "flame-charge": {
+        "zh": "蓄能焰袭",
+        "power": 50,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "让火焰覆盖全身，攻击对手。积蓄力量来提高自己的速度。"
+    },
+    "echoed-voice": {
+        "zh": "回声",
+        "power": 40,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "发出回音进行攻击。每回合只要有人使用回声，威力就会提高。"
+    },
+    "after-you": {
+        "zh": "您先请",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "让对手先行动。"
+    },
+    "stored-power": {
+        "zh": "辅助力量",
+        "power": 20,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用蓄积起来的力量攻击对手。自己的能力提高得越多，威力越大。"
+    },
+    "clear-smog": {
+        "zh": "清除之烟",
+        "power": 50,
+        "type": "poison",
+        "cls": "special",
+        "acc": null,
+        "pp": 15,
+        "desc": "向对手投掷特殊的泥块进行攻击。使对手的能力变化变回原点。"
+    },
+    "quick-guard": {
+        "zh": "快速防守",
+        "power": null,
+        "type": "fighting",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "在１回合内，保护我方全员免受先制招式的攻击。"
+    },
+    "entrainment": {
+        "zh": "找伙伴",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手撒娇，使其特性变得和自己一样。"
+    },
+    "chip-away": {
+        "zh": "逐步击破",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "无视对手的能力变化进行攻击。"
+    },
+    "round": {
+        "zh": "轮唱",
+        "power": 60,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用歌声攻击对手。同伴还可以接着使出轮唱招式，威力也会提高。"
+    },
+    "ally-switch": {
+        "zh": "交换场地",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "用神奇的力量，交换双方的位置。"
+    },
+    "hex": {
+        "zh": "祸不单行",
+        "power": 65,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "给予对手伤害。如果对手处于异常状态，威力会变成２倍。"
+    },
+    "sky-drop": {
+        "zh": "自由落体",
+        "power": 60,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合将对手带上天空，第２回合将其摔下进行攻击。"
+    },
+    "scald": {
+        "zh": "热水",
+        "power": 80,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手喷射煮开的热水进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "incinerate": {
+        "zh": "烧尽",
+        "power": 60,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用火焰攻击对手。如果对手携带树果，就会被烧掉而无法使用。"
+    },
+    "shift-gear": {
+        "zh": "换档",
+        "power": null,
+        "type": "steel",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "转动齿轮，提高自己的攻击和速度。"
+    },
+    "reflect-type": {
+        "zh": "镜面属性",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "反映对手，将自己的属性变成和对手相同的属性。"
+    },
+    "shell-smash": {
+        "zh": "破壳",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "打破外壳，降低自己的防御和特防，但大幅提高攻击、特攻和速度。"
+    },
+    "quash": {
+        "zh": "延后",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "推迟对手的行动，使其在最后行动。"
+    },
+    "heal-pulse": {
+        "zh": "治愈波动",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "放出治愈波动，从而回复对手最大ＨＰ的一半。"
+    },
+    "retaliate": {
+        "zh": "报仇",
+        "power": 70,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "为倒下的同伴报仇。如果上一回合有同伴倒下，威力就会提高。"
+    },
+    "water-pledge": {
+        "zh": "水之誓约",
+        "power": 80,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用水柱进行攻击。如果和火之誓约或草之誓约同时使用，威力就会提高。"
+    },
+    "final-gambit": {
+        "zh": "搏命",
+        "power": null,
+        "type": "fighting",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "给予对手和自己当前ＨＰ相同的伤害。自己也会陷入昏厥。"
+    },
+    "fire-pledge": {
+        "zh": "火之誓约",
+        "power": 80,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用火柱进行攻击。如果和水之誓约或草之誓约同时使用，威力就会提高。"
+    },
+    "acrobatics": {
+        "zh": "杂技",
+        "power": 55,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "轻巧地攻击对手。如果自己没有携带物品，威力就会提高。"
+    },
+    "circle-throw": {
+        "zh": "巴投",
+        "power": 60,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "将对手摔飞出去，强制拉后备宝可梦上场。"
+    },
+    "grass-pledge": {
+        "zh": "草之誓约",
+        "power": 80,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用草柱进行攻击。如果和水之誓约或火之誓约同时使用，威力就会提高。"
+    },
+    "volt-switch": {
+        "zh": "伏特替换",
+        "power": 70,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "攻击对手后，会快速返回，和后备宝可梦进行替换。"
+    },
+    "struggle-bug": {
+        "zh": "虫之抵抗",
+        "power": 50,
+        "type": "bug",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "抵抗并攻击对手。降低对手的特攻。"
+    },
+    "inferno": {
+        "zh": "炼狱",
+        "power": 100,
+        "type": "fire",
+        "cls": "special",
+        "acc": 50,
+        "pp": 5,
+        "desc": "用火焰包围对手进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "bestow": {
+        "zh": "传递礼物",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "将携带的物品交给对手。"
+    },
+    "dragon-tail": {
+        "zh": "龙尾",
+        "power": 60,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用尾巴摔打对手进行攻击。强制拉后备宝可梦上场。"
+    },
+    "electroweb": {
+        "zh": "电网",
+        "power": 55,
+        "type": "electric",
+        "cls": "special",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用电网捕捉对手进行攻击。降低对手的速度。"
+    },
+    "bulldoze": {
+        "zh": "重踏",
+        "power": 60,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用力踩踏地面，攻击自己周围所有的宝可梦。降低对手的速度。"
+    },
+    "drill-run": {
+        "zh": "直冲钻",
+        "power": 80,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 10,
+        "desc": "像钢钻一样，一边旋转一边撞击对手。容易击中要害。"
+    },
+    "dual-chop": {
+        "zh": "二连劈",
+        "power": 40,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "用身体坚硬的部分连续攻击对手２次。"
+    },
+    "frost-breath": {
+        "zh": "冰息",
+        "power": 60,
+        "type": "ice",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "将冷气吹向对手进行攻击。攻击必定会击中要害。"
+    },
+    "sacred-sword": {
+        "zh": "圣剑",
+        "power": 90,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用剑切斩对手进行攻击。无视对手的能力变化。"
+    },
+    "razor-shell": {
+        "zh": "贝壳刃",
+        "power": 75,
+        "type": "water",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 10,
+        "desc": "用锋利的贝壳切斩对手进行攻击。有时会降低对手的防御。"
+    },
+    "work-up": {
+        "zh": "自我激励",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "激励自己，从而提高自己的攻击和特攻。"
+    },
+    "horn-leech": {
+        "zh": "木角",
+        "power": 75,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将角刺入对手进行攻击。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "heart-stamp": {
+        "zh": "爱心印章",
+        "power": 60,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "用可爱的姿势攻击对手。有时会使对手畏缩。"
+    },
+    "steamroller": {
+        "zh": "疯狂滚压",
+        "power": 65,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "像球一样旋转着滚动攻击对手。有时会使对手畏缩。"
+    },
+    "hurricane": {
+        "zh": "暴风",
+        "power": 110,
+        "type": "flying",
+        "cls": "special",
+        "acc": 70,
+        "pp": 10,
+        "desc": "用强烈的风席卷对手进行攻击。有时会使对手混乱。"
+    },
+    "psystrike": {
+        "zh": "精神击破",
+        "power": 100,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "将神奇的念波实体化进行攻击。对手的物理防御越高，伤害越大。"
+    },
+    "cotton-guard": {
+        "zh": "棉花防守",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "用软绵绵的棉花保护身体，从而大幅提高自己的防御。"
+    },
+    "night-daze": {
+        "zh": "暗黑爆破",
+        "power": 85,
+        "type": "dark",
+        "cls": "special",
+        "acc": 95,
+        "pp": 10,
+        "desc": "放出黑暗的冲击波进行攻击。有时会降低对手的命中率。"
+    },
+    "wild-charge": {
+        "zh": "疯狂伏特",
+        "power": 90,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "让电流覆盖全身，猛撞向对手。自己也会受到不小的伤害。"
+    },
+    "leaf-tornado": {
+        "zh": "青草搅拌器",
+        "power": 65,
+        "type": "grass",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用锋利的叶片卷起风暴进行攻击。有时会降低对手的命中率。"
+    },
+    "head-charge": {
+        "zh": "爆炸头突击",
+        "power": 120,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用引以为傲的爆炸头猛撞向对手。自己也会受到不小的伤害。"
+    },
+    "heat-crash": {
+        "zh": "高温重压",
+        "power": null,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用燃烧的身体撞向对手进行攻击。自己比对手越重，威力越大。"
+    },
+    "gear-grind": {
+        "zh": "齿轮飞盘",
+        "power": 50,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 15,
+        "desc": "向对手投掷齿轮进行攻击。连续攻击２次。"
+    },
+    "blue-flare": {
+        "zh": "青焰",
+        "power": 130,
+        "type": "fire",
+        "cls": "special",
+        "acc": 85,
+        "pp": 5,
+        "desc": "用美丽的青色火焰烧尽对手。有时会让对手陷入灼伤状态。"
+    },
+    "relic-song": {
+        "zh": "古老之歌",
+        "power": 75,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "让对手听古老之歌，打动对手的心，从而使其陷入睡眠状态。"
+    },
+    "glaciate": {
+        "zh": "冰封世界",
+        "power": 65,
+        "type": "ice",
+        "cls": "special",
+        "acc": 95,
+        "pp": 10,
+        "desc": "将周围变成冰的世界，降低对手的速度。"
+    },
+    "secret-sword": {
+        "zh": "神秘之剑",
+        "power": 85,
+        "type": "fighting",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用神秘之剑切斩对手进行攻击。使用对手的物理防御来计算伤害。"
+    },
+    "bolt-strike": {
+        "zh": "雷击",
+        "power": 130,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 5,
+        "desc": "劈下强大的雷电进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "tail-slap": {
+        "zh": "扫尾拍打",
+        "power": 25,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 10,
+        "desc": "用坚硬的尾巴拍打对手进行攻击。连续攻击２～５次。"
+    },
+    "techno-blast": {
+        "zh": "高科技光炮",
+        "power": 120,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "向对手放出光线进行攻击。招式的属性会随携带的道具变化。"
+    },
+    "freeze-shock": {
+        "zh": "冰冻伏特",
+        "power": 140,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 5,
+        "desc": "让寒冷的气息覆盖全身，猛撞向对手。有时会让对手陷入麻痹状态。"
+    },
+    "fiery-dance": {
+        "zh": "火之舞",
+        "power": 80,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "让火焰覆盖全身，一边跳舞一边攻击。有时会提高自己的特攻。"
+    },
+    "ice-burn": {
+        "zh": "极寒冷焰",
+        "power": 140,
+        "type": "ice",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用能够冻结一切的极寒冷焰烧尽对手。有时会让对手陷入灼伤状态。"
+    },
+    "searing-shot": {
+        "zh": "火焰弹",
+        "power": 100,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "向对手投掷火焰球进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "fusion-flare": {
+        "zh": "交错火焰",
+        "power": 100,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "释放出巨大的火焰进行攻击。如果和交错闪电同时使用，威力就会提高。"
+    },
+    "v-create": {
+        "zh": "Ｖ热焰",
+        "power": 180,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 5,
+        "desc": "从额头释放出灼热的火焰进行攻击。自己的防御、特防和速度会降低。"
+    },
+    "mat-block": {
+        "zh": "掀榻榻米",
+        "power": null,
+        "type": "fighting",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "掀翻榻榻米，防御对手的攻击。"
+    },
+    "snarl": {
+        "zh": "大声咆哮",
+        "power": 55,
+        "type": "dark",
+        "cls": "special",
+        "acc": 95,
+        "pp": 15,
+        "desc": "没完没了地大声斥责，从而降低对手的特攻。"
+    },
+    "icicle-crash": {
+        "zh": "冰柱坠击",
+        "power": 85,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用大冰柱撞击对手进行攻击。有时会使对手畏缩。"
+    },
+    "fell-stinger": {
+        "zh": "致命针刺",
+        "power": 50,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 25,
+        "desc": "用能够造成致命伤的尖刺刺入对手进行攻击。如果因此使对手陷入昏厥，攻击就会提高。"
+    },
+    "trick-or-treat": {
+        "zh": "万圣夜",
+        "power": null,
+        "type": "ghost",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "邀请对手参加万圣夜派对。在战斗中，会追加幽灵属性。"
+    },
+    "rototiller": {
+        "zh": "耕地",
+        "power": null,
+        "type": "ground",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "翻耕土地，从而让场上的草属性宝可梦的攻击和特攻提高。"
+    },
+    "sticky-web": {
+        "zh": "黏黏网",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "在对手周围围上黏黏的网，降低替换上场的对手的速度。"
+    },
+    "phantom-force": {
+        "zh": "潜灵奇袭",
+        "power": 90,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合消失在某处，第２回合攻击对手。可以无视对手的守护。"
+    },
+    "belch": {
+        "zh": "打嗝",
+        "power": 120,
+        "type": "poison",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "朝着对手打嗝，喷出污泥进行攻击。"
+    },
+    "parabolic-charge": {
+        "zh": "抛物面充电",
+        "power": 65,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "向对手发射电击，同时回复自己给予对手伤害的一半ＨＰ。"
+    },
+    "noble-roar": {
+        "zh": "战吼",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 30,
+        "desc": "发出战吼，降低对手的攻击和特攻。"
+    },
+    "forests-curse": {
+        "zh": "森林诅咒",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "给对手施加森林的诅咒。在战斗中，会追加草属性。"
+    },
+    "ion-deluge": {
+        "zh": "等离子浴",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": null,
+        "pp": 25,
+        "desc": "将周围变成等离子，使一般属性的招式变成电属性。"
+    },
+    "petal-blizzard": {
+        "zh": "落英缤纷",
+        "power": 90,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手卷起花瓣风暴进行攻击。"
+    },
+    "freeze-dry": {
+        "zh": "冷冻干燥",
+        "power": 70,
+        "type": "ice",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "使对手体内的水分冻结进行攻击。对水属性的宝可梦效果绝佳。"
+    },
+    "disarming-voice": {
+        "zh": "魅惑之声",
+        "power": 40,
+        "type": "fairy",
+        "cls": "special",
+        "acc": null,
+        "pp": 15,
+        "desc": "发出魅惑的叫声，给予对手精神上的伤害。攻击必定会命中。"
+    },
+    "flower-shield": {
+        "zh": "鲜花防守",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "用鲜花之力保护自己，从而提高自己的防御。"
+    },
+    "draining-kiss": {
+        "zh": "吸取之吻",
+        "power": 50,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "亲吻对手进行攻击。可以回复给予对手伤害的四分之三ＨＰ。"
+    },
+    "topsy-turvy": {
+        "zh": "颠倒",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "颠倒对手的能力变化。"
+    },
+    "misty-terrain": {
+        "zh": "薄雾场地",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在５回合内，让地面布满雾气，从而不会陷入异常状态。"
+    },
+    "play-rough": {
+        "zh": "嬉闹",
+        "power": 90,
+        "type": "fairy",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "与对手嬉闹并攻击。有时会降低对手的攻击。"
+    },
+    "electrify": {
+        "zh": "输电",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "让对手触电，使其在下次使出的电属性招式威力会提高。"
+    },
+    "crafty-shield": {
+        "zh": "戏法防守",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在１回合内，保护我方全员免受变化招式的攻击。"
+    },
+    "moonblast": {
+        "zh": "月亮之力",
+        "power": 95,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "借用月亮的力量攻击对手。有时会降低对手的特攻。"
+    },
+    "fairy-lock": {
+        "zh": "妖精之锁",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在１回合内，使场上的宝可梦无法替换。"
+    },
+    "fairy-wind": {
+        "zh": "妖精之风",
+        "power": 40,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 100,
+        "pp": 30,
+        "desc": "刮起妖精之风，吹向对手进行攻击。"
+    },
+    "parting-shot": {
+        "zh": "抛下狠话",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "抛下狠话，降低对手的攻击和特攻，然后和后备宝可梦进行替换。"
+    },
+    "grassy-terrain": {
+        "zh": "青草场地",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在５回合内，让地面布满青草，从而回复场上宝可梦的ＨＰ。"
+    },
+    "boomburst": {
+        "zh": "爆音波",
+        "power": 140,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手发射爆炸般的声音进行攻击。"
+    },
+    "fusion-bolt": {
+        "zh": "交错闪电",
+        "power": 100,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "释放出巨大的闪电进行攻击。如果和交错火焰同时使用，威力就会提高。"
+    },
+    "diamond-storm": {
+        "zh": "钻石风暴",
+        "power": 100,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 5,
+        "desc": "用钻石般的光芒攻击对手。有时会大幅提高自己的防御。"
+    },
+    "kings-shield": {
+        "zh": "王者盾牌",
+        "power": null,
+        "type": "steel",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "完全抵挡所有的攻击。同时降低接触到的对手的攻击。"
+    },
+    "play-nice": {
+        "zh": "和睦相处",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "和对手和睦相处，使其放松警惕，从而降低对手的攻击。"
+    },
+    "confide": {
+        "zh": "密语",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "和对手密语，使其放松警惕，从而降低对手的特攻。"
+    },
+    "spiky-shield": {
+        "zh": "尖刺防守",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "完全抵挡所有的攻击。同时给予接触到的对手伤害。"
+    },
+    "water-shuriken": {
+        "zh": "飞水手里剑",
+        "power": 15,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用粘液制成的手里剑，连续攻击２～５次。必定能够先制攻击。"
+    },
+    "hyperspace-hole": {
+        "zh": "异次元洞",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": null,
+        "pp": 5,
+        "desc": "通过异次元的空间，攻击对手。可以无视对手的守护。"
+    },
+    "steam-eruption": {
+        "zh": "蒸汽爆炸",
+        "power": 110,
+        "type": "water",
+        "cls": "special",
+        "acc": 95,
+        "pp": 5,
+        "desc": "向对手喷射高温蒸汽进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "geomancy": {
+        "zh": "大地掌控",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "第１回合收集能量，第２回合提高自己的特攻、特防和速度。"
+    },
+    "aromatic-mist": {
+        "zh": "芳香薄雾",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "用神奇的香气治愈同伴的异常状态。"
+    },
+    "powder": {
+        "zh": "粉尘",
+        "power": null,
+        "type": "bug",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "将粉尘撒在对手身上。如果对手使出火属性招式，就会发生爆炸。"
+    },
+    "magnetic-flux": {
+        "zh": "磁场操控",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "利用磁场的力量，提高自己和同伴的防御和特防。"
+    },
+    "mystical-fire": {
+        "zh": "魔法火焰",
+        "power": 75,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "放出神奇的火焰进行攻击。同时降低对手的特攻。"
+    },
+    "venom-drench": {
+        "zh": "毒液陷阱",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "将毒液泼向对手。如果对手处于中毒状态，其攻击、特攻和速度会降低。"
+    },
+    "electric-terrain": {
+        "zh": "电气场地",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在５回合内，让地面布满电气，从而不会陷入睡眠状态。"
+    },
+    "celebrate": {
+        "zh": "庆祝",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "祝贺宝可梦。"
+    },
+    "eerie-impulse": {
+        "zh": "怪异电波",
+        "power": null,
+        "type": "electric",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "从身体发出怪异的电波，从而大幅降低对手的特攻。"
+    },
+    "nuzzle": {
+        "zh": "蹭蹭脸颊",
+        "power": 20,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "将带电的脸颊蹭向对手进行攻击。使对手陷入麻痹状态。"
+    },
+    "hold-back": {
+        "zh": "手下留情",
+        "power": 40,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 40,
+        "desc": "对手的ＨＰ至少会留下１ＨＰ。"
+    },
+    "hold-hands": {
+        "zh": "牵手",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 40,
+        "desc": "牵起同伴的手，一起加油。"
+    },
+    "dazzling-gleam": {
+        "zh": "魔法闪耀",
+        "power": 80,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手发射强光进行攻击。"
+    },
+    "happy-hour": {
+        "zh": "欢乐时光",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "和同伴一起快乐地度过时光。"
+    },
+    "infestation": {
+        "zh": "死缠烂打",
+        "power": 20,
+        "type": "bug",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "在４～５回合内，缠住对手进行攻击。在此期间，对手无法逃走。"
+    },
+    "baby-doll-eyes": {
+        "zh": "圆瞳",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": 100,
+        "pp": 30,
+        "desc": "用圆瞳凝视对手，从而降低对手的攻击。"
+    },
+    "flying-press": {
+        "zh": "飞身重压",
+        "power": 100,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 10,
+        "desc": "从空中落下，同时使出格斗和飞行属性的攻击。"
+    },
+    "lands-wrath": {
+        "zh": "大地神力",
+        "power": 120,
+        "type": "ground",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "将大地之力转化为力量进行攻击。"
+    },
+    "light-of-ruin": {
+        "zh": "破灭之光",
+        "power": 140,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用耀眼的光芒攻击对手。自己也会受到伤害。"
+    },
+    "thousand-waves": {
+        "zh": "千波激荡",
+        "power": 120,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "掀起波涛，攻击对手。"
+    },
+    "oblivion-wing": {
+        "zh": "死亡之翼",
+        "power": 80,
+        "type": "flying",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用翅膀攻击对手。可以回复给予对手伤害的HP。"
+    },
+    "thousand-arrows": {
+        "zh": "千箭齐发",
+        "power": 100,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手发射无数箭矢进行攻击。也能击中处于飞翔或电磁飘浮状态的宝可梦。"
+    },
+    "dragon-ascent": {
+        "zh": "画龙点睛",
+        "power": 120,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "通过画出龙的眼睛，提高自己的力量。降低自己的防御和特防。"
+    },
+    "origin-pulse": {
+        "zh": "根源波动",
+        "power": 110,
+        "type": "water",
+        "cls": "special",
+        "acc": 85,
+        "pp": 10,
+        "desc": "用无穷无尽的根源之力攻击对手。"
+    },
+    "breakneck-blitz--physical": {
+        "zh": "究极无敌大冲撞",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出全力猛撞向对手进行攻击。"
+    },
+    "breakneck-blitz--special": {
+        "zh": "究极无敌大冲撞",
+        "power": null,
+        "type": "normal",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出全力猛撞向对手进行攻击。"
+    },
+    "hyperspace-fury": {
+        "zh": "异次元猛攻",
+        "power": 100,
+        "type": "dark",
+        "cls": "physical",
+        "acc": null,
+        "pp": 5,
+        "desc": "通过异次元的空间，攻击对手。可以无视对手的守护。"
+    },
+    "all-out-pummeling--special": {
+        "zh": "全力无双激烈拳",
+        "power": null,
+        "type": "fighting",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出全力出拳进行攻击。"
+    },
+    "all-out-pummeling--physical": {
+        "zh": "全力无双激烈拳",
+        "power": null,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出全力出拳进行攻击。"
+    },
+    "supersonic-skystrike--special": {
+        "zh": "极速俯冲轰烈撞",
+        "power": null,
+        "type": "flying",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出全力俯冲进行攻击。"
+    },
+        "supersonic-skystrike--physical": {
+        "zh": "极速俯冲轰烈撞",
+        "power": null,
+        "type": "flying",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出全力俯冲进行攻击。"
+    },
+    "power-up-punch": {
+        "zh": "增强拳",
+        "power": 40,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "通过反复击打，提高自己的身体，从而逐渐提高攻击。"
+    },
+    "acid-downpour--physical": {
+        "zh": "强酸剧毒灭绝雨",
+        "power": null,
+        "type": "poison",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，降下强酸剧毒灭绝雨进行攻击。"
+    },
+    "precipice-blades": {
+        "zh": "断崖之剑",
+        "power": 120,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 10,
+        "desc": "将大地的力量转化为刀刃，切斩对手进行攻击。"
+    },
+    "tectonic-rage--physical": {
+        "zh": "地隆啸天大终结",
+        "power": null,
+        "type": "ground",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，借助大地之力给予对手重大伤害。"
+    },
+    "tectonic-rage--special": {
+        "zh": "地隆啸天大终结",
+        "power": null,
+        "type": "ground",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，借助大地之力给予对手重大伤害。"
+    },
+    "continental-crush--physical": {
+        "zh": "毁天灭地巨岩坠",
+        "power": null,
+        "type": "rock",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，利用巨大的岩石给予对手重大伤害。"
+    },
+    "acid-downpour--special": {
+        "zh": "强酸剧毒灭绝雨",
+        "power": null,
+        "type": "poison",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，降下强酸剧毒灭绝雨进行攻击。"
+    },
+    "continental-crush--special": {
+        "zh": "毁天灭地巨岩坠",
+        "power": null,
+        "type": "rock",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，利用巨大的岩石给予对手重大伤害。"
+    },
+    "corkscrew-crash--physical": {
+        "zh": "超绝螺旋连击",
+        "power": null,
+        "type": "steel",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出超绝的螺旋连击。"
+    },
+    "never-ending-nightmare--special": {
+        "zh": "无尽暗夜之诱惑",
+        "power": null,
+        "type": "ghost",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，将对手封入无尽的黑暗之中。"
+    },
+    "corkscrew-crash--special": {
+        "zh": "超绝螺旋连击",
+        "power": null,
+        "type": "steel",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出超绝的螺旋连击。"
+    },
+    "savage-spin-out--physical": {
+        "zh": "绝对捕食回旋斩",
+        "power": null,
+        "type": "bug",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用巨大的捕食之颚进行回旋斩。"
+    },
+    "never-ending-nightmare--physical": {
+        "zh": "无尽暗夜之诱惑",
+        "power": null,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，将对手封入无尽的黑暗之中。"
+    },
+    "inferno-overdrive--physical": {
+        "zh": "超强极限爆焰弹",
+        "power": null,
+        "type": "fire",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，发射超强极限的爆焰弹。"
+    },
+    "savage-spin-out--special": {
+        "zh": "绝对捕食回旋斩",
+        "power": null,
+        "type": "bug",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用巨大的捕食之颚进行回旋斩。"
+    },
+    "inferno-overdrive--special": {
+        "zh": "超强极限爆焰弹",
+        "power": null,
+        "type": "fire",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，发射超强极限的爆焰弹。"
+    },
+    "hydro-vortex--physical": {
+        "zh": "超级水流大漩涡",
+        "power": null,
+        "type": "water",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，制造巨大的水漩涡吞没对手。"
+    },
+    "shattered-psyche--special": {
+        "zh": "至高精神破坏波",
+        "power": null,
+        "type": "psychic",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，释放至高无上的精神破坏波。"
+    },
+    "gigavolt-havoc--physical": {
+        "zh": "终极伏特狂雷闪",
+        "power": null,
+        "type": "electric",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，释放终极的伏特狂雷闪。"
+    },
+    "subzero-slammer--special": {
+        "zh": "激狂大地万里冰",
+        "power": null,
+        "type": "ice",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用极寒的冰封住万里大地。"
+    },
+    "subzero-slammer--physical": {
+        "zh": "激狂大地万里冰",
+        "power": null,
+        "type": "ice",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用极寒的冰封住万里大地。"
+    },
+    "gigavolt-havoc--special": {
+        "zh": "终极伏特狂雷闪",
+        "power": null,
+        "type": "electric",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，释放终极的伏特狂雷闪。"
+    },
+    "black-hole-eclipse--physical": {
+        "zh": "黑洞吞噬万物灭",
+        "power": null,
+        "type": "dark",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用黑洞吞噬万物。"
+    },
+    "devastating-drake--special": {
+        "zh": "究极巨龙震天地",
+        "power": null,
+        "type": "dragon",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用究极的巨龙之力震动天地。"
+    },
+    "bloom-doom--special": {
+        "zh": "绚烂缤纷花怒放",
+        "power": null,
+        "type": "grass",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，让绚烂缤纷的花朵怒放。"
+    },
+    "hydro-vortex--special": {
+        "zh": "超级水流大漩涡",
+        "power": null,
+        "type": "water",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，制造巨大的水漩涡吞没对手。"
+    },
+    "shattered-psyche--physical": {
+        "zh": "至高精神破坏波",
+        "power": null,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，释放至高无上的精神破坏波。"
+    },
+    "bloom-doom--physical": {
+        "zh": "绚烂缤纷花怒放",
+        "power": null,
+        "type": "grass",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，让绚烂缤纷的花朵怒放。"
+    },
+    "catastropika": {
+        "zh": "皮卡皮卡必杀击",
+        "power": 210,
+        "type": "electric",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "皮卡丘专用的Ｚ招式。通过Ｚ力量，发动皮卡皮卡必杀击。"
+    },
+    "twinkle-tackle--special": {
+        "zh": "可爱星星飞天撞",
+        "power": null,
+        "type": "fairy",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，从空中以可爱星星般的速度撞向对手。"
+    },
+    "black-hole-eclipse--special": {
+        "zh": "黑洞吞噬万物灭",
+        "power": null,
+        "type": "dark",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用黑洞吞噬万物。"
+    },
+    "devastating-drake--physical": {
+        "zh": "究极巨龙震天地",
+        "power": null,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，用究极的巨龙之力震动天地。"
+    },
+    "first-impression": {
+        "zh": "迎头一击",
+        "power": 90,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在出场后立刻使出，能够先制攻击。"
+    },
+    "baneful-bunker": {
+        "zh": "碉堡",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "完全抵挡对手的攻击。同时会使接触到的对手陷入中毒状态。"
+    },
+    "darkest-lariat": {
+        "zh": "ＤＤ金勾臂",
+        "power": 85,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "无视对手的能力变化进行攻击。"
+    },
+    "shore-up": {
+        "zh": "集沙",
+        "power": null,
+        "type": "ground",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "回复自己最大ＨＰ的一半。在沙暴天气下回复量会提高。"
+    },
+    "spirit-shackle": {
+        "zh": "缝影",
+        "power": 80,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "攻击对手，并使其无法逃走。"
+    },
+    "high-horsepower": {
+        "zh": "十万马力",
+        "power": 95,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 10,
+        "desc": "用巨大的力量猛撞对手进行攻击。"
+    },
+    "sparkling-aria": {
+        "zh": "泡影的咏叹调",
+        "power": 90,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用歌声攻击对手。可以治愈我方全员的异常状态。"
+    },
+    "twinkle-tackle--physical": {
+        "zh": "可爱星星飞天撞",
+        "power": null,
+        "type": "fairy",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，从空中以可爱星星般的速度撞向对手。"
+    },
+    "ice-hammer": {
+        "zh": "冰锤",
+        "power": 100,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用巨大的冰锤攻击对手。有时会降低对手的速度。"
+    },
+    "leafage": {
+        "zh": "树叶",
+        "power": 40,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 40,
+        "desc": "用树叶攻击对手。"
+    },
+    "spotlight": {
+        "zh": "聚光灯",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "将聚光灯打向对手，使其成为所有攻击的目标。"
+    },
+    "toxic-thread": {
+        "zh": "毒丝",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用毒丝缠住对手，使其陷入中毒状态并降低速度。"
+    },
+    "strength-sap": {
+        "zh": "吸取力量",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "吸取对手的力量，回复自己的ＨＰ，并降低对手的攻击。"
+    },
+    "throat-chop": {
+        "zh": "地狱突刺",
+        "power": 80,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用尖刺贯穿对手进行攻击。在３回合内，对手无法使用声音招式。"
+    },
+    "solar-blade": {
+        "zh": "日光刃",
+        "power": 125,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合收集日光，第２回合用光刃攻击对手。"
+    },
+    "gear-up": {
+        "zh": "辅助齿轮",
+        "power": null,
+        "type": "steel",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "用齿轮的力量，提高我方全体的攻击和特攻。"
+    },
+    "laser-focus": {
+        "zh": "磨砺",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 30,
+        "desc": "磨砺精神，使下一次攻击必定击中要害。"
+    },
+    "floral-healing": {
+        "zh": "花疗",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "回复对手最大ＨＰ的一半。"
+    },
+    "anchor-shot": {
+        "zh": "掷锚",
+        "power": 80,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "将锚掷向对手进行攻击，使其无法逃走。"
+    },
+    "pollen-puff": {
+        "zh": "花粉团",
+        "power": 90,
+        "type": "bug",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手投掷花粉团进行攻击。如果投向同伴，则会回复其ＨＰ。"
+    },
+    "power-trip": {
+        "zh": "嚣张",
+        "power": 20,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "耀武扬威地进行攻击。自己的能力提高得越多，威力越大。"
+    },
+    "psychic-terrain": {
+        "zh": "精神场地",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在５回合内，让地面布满精神力量，从而不会受到先制招式的攻击。"
+    },
+    "lunge": {
+        "zh": "猛扑",
+        "power": 80,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "猛扑向对手进行攻击。会降低对手的攻击。"
+    },
+    "speed-swap": {
+        "zh": "速度互换",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "利用超能力互换自己和对手的速度。"
+    },
+    "smart-strike": {
+        "zh": "修长之角",
+        "power": 70,
+        "type": "steel",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "用尖锐且修长的角刺向对手进行攻击。攻击必定会命中。"
+    },
+    "burn-up": {
+        "zh": "燃尽",
+        "power": 130,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用火焰攻击对手。自己也会变成无属性。"
+    },
+    "instruct": {
+        "zh": "号令",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "号令对手，使其再使出一次刚刚使用的招式。"
+    },
+    "fire-lash": {
+        "zh": "火焰鞭",
+        "power": 80,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用燃烧的鞭子抽打对手进行攻击。会降低对手的防御。"
+    },
+    "core-enforcer": {
+        "zh": "核心惩罚者",
+        "power": 90,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc":"放出必定击中要害惩戒能量攻击对手。如果对手已经行动过，则消除其特性。对妖精和恶属性效果绝佳。"
+    },
+    "purify": {
+        "zh": "净化",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "治愈对手的异常状态，并回复其ＨＰ。"
+    },
+    "clanging-scales": {
+        "zh": "鳞片噪音",
+        "power": 110,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "摩擦鳞片发出噪音进行攻击。会降低自己的防御。"
+    },
+    "dragon-hammer": {
+        "zh": "龙锤",
+        "power": 90,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用坚硬的头部猛撞对手进行攻击。"
+    },
+    "brutal-swing": {
+        "zh": "狂舞挥打",
+        "power": 60,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "狂乱地挥舞手臂进行攻击。"
+    },
+    "beak-blast": {
+        "zh": "鸟嘴加农炮",
+        "power": 100,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "第１回合加热鸟嘴，第２回合发射进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "oceanic-operetta": {
+        "zh": "海神庄严交响乐",
+        "power": 195,
+        "type": "water",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，奏响海神庄严交响乐。"
+    },
+    "aurora-veil": {
+        "zh": "极光幕",
+        "power": null,
+        "type": "ice",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "在５回合内减弱受到的物理和特殊攻击的伤害。"
+    },
+    "revelation-dance": {
+        "zh": "觉醒之舞",
+        "power": 90,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "通过舞蹈觉醒力量进行攻击。招式的属性会随宝可梦而变化。"
+    },
+    "trop-kick": {
+        "zh": "热带踢",
+        "power": 70,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用热带般的飞踢攻击对手。会降低对手的攻击。"
+    },
+    "soul-stealing-7-star-strike": {
+        "zh": "七星夺魂腿",
+        "power": 195,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出七星夺魂腿。"
+    },
+    "guardian-of-alola": {
+        "zh": "巨人卫士・阿罗拉",
+        "power": null,
+        "type": "fairy",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，召唤巨人卫士・阿罗拉进行攻击。"
+    },
+    "malicious-moonsault": {
+        "zh": "极恶飞跃粉碎击",
+        "power": 180,
+        "type": "dark",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出极恶的飞跃粉碎击。"
+    },
+    "fleur-cannon": {
+        "zh": "花朵加农炮",
+        "power": 130,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用花朵加农炮攻击对手。自己的特攻会大幅降低。"
+    },
+    "stoked-sparksurfer": {
+        "zh": "驾雷驭电戏冲浪",
+        "power": 175,
+        "type": "electric",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，驾雷驭电戏冲浪进行攻击。"
+    },
+    "psychic-fangs": {
+        "zh": "精神之牙",
+        "power": 85,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用精神之牙咬住对手进行攻击。可以破坏光墙和反射壁等。"
+    },
+    "extreme-evoboost": {
+        "zh": "九彩升华齐聚顶",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，九彩升华齐聚顶，提高自己的所有能力。"
+    },
+    "stomping-tantrum": {
+        "zh": "跺脚",
+        "power": 75,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用力跺脚进行攻击。如果上一回合招式没有命中，威力会变成２倍。"
+    },
+    "liquidation": {
+        "zh": "水流裂破",
+        "power": 85,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用水流之力攻击对手。会降低对手的防御。"
+    },
+    "genesis-supernova": {
+        "zh": "起源超新星大爆炸",
+        "power": 185,
+        "type": "psychic",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，引发起源超新星大爆炸。"
+    },
+    "accelerock": {
+        "zh": "冲岩",
+        "power": 40,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "以迅雷不及掩耳之势冲撞对手。必定能够先制攻击。"
+    },
+    "shell-trap": {
+        "zh": "陷阱甲壳",
+        "power": 150,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "设置陷阱，如果对手进行物理攻击则会受到伤害。"
+    },
+    "sinister-arrow-raid": {
+        "zh": "遮天蔽日暗影箭",
+        "power": 180,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，射出遮天蔽日的暗影箭。"
+    },
+    "shadow-bone": {
+        "zh": "暗影之骨",
+        "power": 85,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用暗影之骨攻击对手。有时会降低对手的防御。"
+    },
+    "pulverizing-pancake": {
+        "zh": "认真起来大爆击",
+        "power": 210,
+        "type": "normal",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，认真起来大爆击。"
+    },
+    "spectral-thief": {
+        "zh": "暗影偷盗",
+        "power": 90,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "盗取对手的能力变化，然后进行攻击。"
+    },
+    "prismatic-laser": {
+        "zh": "棱镜镭射",
+        "power": 160,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用棱镜镭射攻击对手。下一回合自己将无法动弹。"
+    },
+    "moongeist-beam": {
+        "zh": "暗影之光",
+        "power": 100,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用暗影之光攻击对手。可以无视对手的特性。"
+    },
+    "sunsteel-strike": {
+        "zh": "流星闪冲",
+        "power": 100,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用流星闪冲攻击对手。可以无视对手的特性。"
+    },
+    "zing-zap": {
+        "zh": "麻麻刺刺",
+        "power": 80,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用麻麻刺刺进行攻击。有时会使对手畏缩。"
+    },
+    "multi-attack": {
+        "zh": "多属性攻击",
+        "power": 120,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用多属性攻击对手。招式的属性会随携带的石板变化。"
+    },
+    "photon-geyser": {
+        "zh": "光子喷涌",
+        "power": 100,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用光子喷涌攻击对手。使用对手的物理防御来计算伤害。"
+    },
+    "natures-madness": {
+        "zh": "自然之怒",
+        "power": null,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "让对手的ＨＰ减半。"
+    },
+    "10-000-000-volt-thunderbolt": {
+        "zh": "千万伏特",
+        "power": 195,
+        "type": "electric",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，发动千万伏特。"
+    },
+    "plasma-fists": {
+        "zh": "等离子闪电拳",
+        "power": 100,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用等离子闪电拳攻击对手。有时会让对手陷入麻痹状态。"
+    },
+    "tearful-look": {
+        "zh": "泪眼汪汪",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 20,
+        "desc": "泪眼汪汪地看着对手，从而降低对手的攻击和特攻。"
+    },
+    "mind-blown": {
+        "zh": "惊爆大头",
+        "power": 150,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用惊爆大头攻击对手。自己也会受到伤害。"
+    },
+    "searing-sunraze-smash": {
+        "zh": "日光回旋下苍穹",
+        "power": 200,
+        "type": "steel",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出日光回旋下苍穹。"
+    },
+    "lets-snuggle-forever": {
+        "zh": "亲密无间大乱揍",
+        "power": 190,
+        "type": "fairy",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使出亲密无间大乱揍。"
+    },
+    "splintered-stormshards": {
+        "zh": "狼啸石牙飓风暴",
+        "power": 190,
+        "type": "rock",
+        "cls": "physical",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，唤起狼啸石牙飓风暴。"
+    },
+    "floaty-fall": {
+        "zh": "飘飘坠落",
+        "power": 90,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 15,
+        "desc": "轻飘飘地坠落进行攻击。有时会使对手混乱。"
+    },
+    "zippy-zap": {
+        "zh": "电电加速",
+        "power": 80,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "以电光石火般的速度进行攻击。必定能够先制攻击。"
+    },
+    "splishy-splash": {
+        "zh": "滔滔冲浪",
+        "power": 90,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用滔滔冲浪进行攻击。"
+    },
+    "light-that-burns-the-sky": {
+        "zh": "焚天灭世炽光爆",
+        "power": 200,
+        "type": "psychic",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，引发焚天灭世炽光爆。"
+    },
+    "sizzly-slide": {
+        "zh": "熊熊火爆",
+        "power": 60,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用熊熊大火进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "freezy-frost": {
+        "zh": "冰冰霜冻",
+        "power": 100,
+        "type": "ice",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用冰冰霜冻进行攻击。有时会降低对手的速度。"
+    },
+    "glitzy-glow": {
+        "zh": "哗哗气场",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用哗哗气场进行攻击。有时会提高自己的特防。"
+    },
+    "pika-papow": {
+        "zh": "闪闪雷光",
+        "power": null,
+        "type": "electric",
+        "cls": "special",
+        "acc": null,
+        "pp": 20,
+        "desc": "用闪闪雷光进行攻击。"
+    },
+    "veevee-volley": {
+        "zh": "砰砰击破",
+        "power": null,
+        "type": "normal",
+        "cls": "physical",
+        "acc": null,
+        "pp": 20,
+        "desc": "用砰砰击破进行攻击。"
+    },
+    "baddy-bad": {
+        "zh": "坏坏领域",
+        "power": 80,
+        "type": "dark",
+        "cls": "special",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用坏坏领域进行攻击。有时会降低对手的特防。"
+    },
+    "buzzy-buzz": {
+        "zh": "麻麻电击",
+        "power": 60,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用麻麻电击进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "clangorous-soulblaze": {
+        "zh": "炽魂热舞烈音爆",
+        "power": 185,
+        "type": "dragon",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，发出炽魂热舞烈音爆。"
+    },
+    "sappy-seed": {
+        "zh": "茁茁轰炸",
+        "power": 100,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用茁茁轰炸进行攻击。有时会降低对手的防御。"
+    },
+    "double-iron-bash": {
+        "zh": "钢拳双击",
+        "power": 60,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用钢拳连续攻击对手２次。有时会使对手畏缩。"
+    },
+    "sparkly-swirl": {
+        "zh": "亮亮风暴",
+        "power": 120,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 85,
+        "pp": 5,
+        "desc": "用亮亮风暴进行攻击。可以治愈我方全员的异常状态。"
+    },
+    "menacing-moonraze-maelstrom": {
+        "zh": "月华飞溅落灵霄",
+        "power": 200,
+        "type": "ghost",
+        "cls": "special",
+        "acc": null,
+        "pp": 1,
+        "desc": "通过Ｚ力量，使月华飞溅落灵霄。"
+    },
+    "max-guard": {
+        "zh": "极巨防壁",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "完全抵挡对手包括极巨招式在内的攻击。连续使出则容易失败。"
+    },
+    "bouncy-bubble": {
+        "zh": "活活气泡",
+        "power": 60,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用活活气泡进行攻击。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "stuff-cheeks": {
+        "zh": "大快朵颐",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "吃掉携带的树果，提高自己的防御。"
+    },
+    "magic-powder": {
+        "zh": "魔法粉",
+        "power": null,
+        "type": "psychic",
+        "cls": "status",
+        "acc": 100,
+        "pp": 20,
+        "desc": "撒出魔法粉，使对手在３回合内变成超能力属性。"
+    },
+    "tar-shot": {
+        "zh": "沥青射击",
+        "power": null,
+        "type": "rock",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "向对手发射沥青，降低其速度，并使其陷入灼伤状态。"
+    },
+    "jaw-lock": {
+        "zh": "紧咬不放",
+        "power": 80,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "紧紧咬住对手，使其在４～５回合内无法替换。"
+    },
+    "dynamax-cannon": {
+        "zh": "极巨炮",
+        "power": 100,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "极巨化宝可梦使出的龙属性攻击。"
+    },
+    "snipe-shot": {
+        "zh": "狙击",
+        "power": 80,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "瞄准对手的要害进行攻击。容易击中要害。"
+    },
+    "dragon-darts": {
+        "zh": "龙箭",
+        "power": 50,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "向对手发射龙箭进行攻击。"
+    },
+    "teatime": {
+        "zh": "茶会",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "举办茶会，让场上所有宝可梦吃掉携带的树果。"
+    },
+    "octolock": {
+        "zh": "蛸固",
+        "power": null,
+        "type": "fighting",
+        "cls": "status",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用吸盘固定住对手，每回合降低其防御和特防。"
+    },
+    "bolt-beak": {
+        "zh": "电喙",
+        "power": 85,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用电喙攻击对手。如果比对手先行动，威力会提高。"
+    },
+    "court-change": {
+        "zh": "换场",
+        "power": null,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "交换双方场上的状态。"
+    },
+    "max-flare": {
+        "zh": "极巨火爆",
+        "power": 100,
+        "type": "fire",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的火属性攻击。可在５回合内让日照变得强烈。"
+    },
+    "max-lightning": {
+        "zh": "极巨闪电",
+        "power": 10,
+        "type": "electric",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的电属性攻击。可在５回合内降下电气场地。"
+    },
+    "no-retreat": {
+        "zh": "背水一战",
+        "power": null,
+        "type": "fighting",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "提高自己的所有能力，但之后无法替换。"
+    },
+    "max-knuckle": {
+        "zh": "极巨拳斗",
+        "power": 10,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的格斗属性攻击。会提高我方全体的攻击。"
+    },
+    "max-phantasm": {
+        "zh": "极巨幽魂",
+        "power": 10,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的幽灵属性攻击。会降低对手全体的防御。"
+    },
+    "max-flutterby": {
+        "zh": "极巨虫蛊",
+        "power": 10,
+        "type": "bug",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的虫属性攻击。会降低对手全体的特攻。"
+    },
+    "max-strike": {
+        "zh": "极巨攻击",
+        "power": 10,
+        "type": "normal",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的普通属性攻击。会降低对手全体的速度。"
+    },
+    "max-geyser": {
+        "zh": "极巨水流",
+        "power": 10,
+        "type": "water",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的水属性攻击。可在５回合内降下大雨。"
+    },
+    "max-hailstorm": {
+        "zh": "极巨寒冰",
+        "power": 10,
+        "type": "ice",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的冰属性攻击。可在５回合内降下冰雹。"
+    },
+    "max-wyrmwind": {
+        "zh": "极巨龙骑",
+        "power": 10,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的龙属性攻击。会降低对手全体的攻击。"
+    },
+    "max-airstream": {
+        "zh": "极巨飞冲",
+        "power": 10,
+        "type": "flying",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的飞行属性攻击。会提高我方全体的速度。"
+    },
+    "max-rockfall": {
+        "zh": "极巨岩石",
+        "power": 10,
+        "type": "rock",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的岩石属性攻击。可在５回合内卷起沙暴。"
+    },
+    "max-darkness": {
+        "zh": "极巨恶霸",
+        "power": 10,
+        "type": "dark",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的恶属性攻击。会降低对手全体的特防。"
+    },
+    "fishious-rend": {
+        "zh": "鳃咬",
+        "power": 85,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用鳃咬住对手进行攻击。如果比对手先行动，威力会变成２倍。"
+    },
+    "max-steelspike": {
+        "zh": "极巨钢铁",
+        "power": 10,
+        "type": "steel",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的钢属性攻击。会提高我方全体的防御。"
+    },
+    "max-overgrowth": {
+        "zh": "极巨草原",
+        "power": 10,
+        "type": "grass",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的草属性攻击。可在５回合内布下青草场地。"
+    },
+    "max-starfall": {
+        "zh": "极巨妖精",
+        "power": 10,
+        "type": "fairy",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的妖精属性攻击。可在５回合内布下薄雾场地。"
+    },
+    "max-mindstorm": {
+        "zh": "极巨超能",
+        "power": 10,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的超能力属性攻击。可在５回合内布下精神场地。"
+    },
+    "clangorous-soul": {
+        "zh": "魂舞烈音爆",
+        "power": null,
+        "type": "dragon",
+        "cls": "status",
+        "acc": 100,
+        "pp": 5,
+        "desc": "削减少许自己的ＨＰ，提高自己的攻击、防御、特攻、特防和速度。"
+    },
+    "body-press": {
+        "zh": "扑击",
+        "power": 80,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用身体扑向对手进行攻击。使用自己的防御来计算伤害。"
+    },
+    "snap-trap": {
+        "zh": "捕兽夹",
+        "power": 35,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "设置捕兽夹，使替换上场的对手受到伤害。"
+    },
+    "decorate": {
+        "zh": "装饰",
+        "power": null,
+        "type": "fairy",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "装饰对手，提高其攻击和特攻。"
+    },
+    "max-ooze": {
+        "zh": "极巨酸毒",
+        "power": 10,
+        "type": "poison",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的毒属性攻击。会提高我方全体的特攻。"
+    },
+    "max-quake": {
+        "zh": "极巨大地",
+        "power": 10,
+        "type": "ground",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "极巨化宝可梦使出的地面属性攻击。会提高我方全体的特防。"
+    },
+    "drum-beating": {
+        "zh": "鼓击",
+        "power": 80,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用鼓击打对手进行攻击。会降低对手的速度。"
+    },
+    "behemoth-blade": {
+        "zh": "巨兽斩",
+        "power": 100,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用巨大的剑切斩对手进行攻击。对极巨化宝可梦效果绝佳。"
+    },
+    "breaking-swipe": {
+        "zh": "广域破坏",
+        "power": 60,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "广泛地破坏进行攻击。会降低对手的攻击。"
+    },
+    "behemoth-bash": {
+        "zh": "巨兽弹",
+        "power": 100,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用巨大的炮弹攻击对手。对极巨化宝可梦效果绝佳。"
+    },
+    "aura-wheel": {
+        "zh": "气场轮",
+        "power": 110,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用气场轮进行攻击。根据场地的不同，招式的属性会改变。"
+    },
+    "pyro-ball": {
+        "zh": "火焰球",
+        "power": 120,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用火焰球进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "overdrive": {
+        "zh": "破音",
+        "power": 80,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用刺耳的声音进行攻击。有时会降低对手的特防。"
+    },
+    "spirit-break": {
+        "zh": "灵魂冲击",
+        "power": 75,
+        "type": "fairy",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用灵魂冲击进行攻击。会降低对手的特攻。"
+    },
+    "life-dew": {
+        "zh": "生命水滴",
+        "power": null,
+        "type": "water",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "洒出神秘的水滴，回复自己和同伴最大ＨＰ的１/４。"
+    },
+    "apple-acid": {
+        "zh": "苹果酸",
+        "power": 80,
+        "type": "grass",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用苹果酸进行攻击。会降低对手的防御。"
+    },
+    "strange-steam": {
+        "zh": "神奇蒸汽",
+        "power": 90,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 95,
+        "pp": 10,
+        "desc": "喷出神奇蒸汽进行攻击。有时会使对手混乱。"
+    },
+    "obstruct": {
+        "zh": "拦堵",
+        "power": null,
+        "type": "dark",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "完全抵挡对手的攻击。同时会降低接触到的对手的攻击。"
+    },
+    "eternabeam": {
+        "zh": "无极光束",
+        "power": 160,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用无极光束攻击对手。下一回合自己将无法动弹。"
+    },
+    "meteor-assault": {
+        "zh": "流星突击",
+        "power": 150,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用流星突击进行攻击。下一回合自己将无法动弹。"
+    },
+    "steel-beam": {
+        "zh": "铁蹄光线",
+        "power": 140,
+        "type": "steel",
+        "cls": "special",
+        "acc": 95,
+        "pp": 5,
+        "desc": "用铁蹄光线攻击对手。自己也会受到伤害。"
+    },
+    "branch-poke": {
+        "zh": "木枝突刺",
+        "power": 40,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 40,
+        "desc": "用木枝突刺对手进行攻击。"
+    },
+    "grav-apple": {
+        "zh": "万有引力",
+        "power": 80,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用万有引力进行攻击。"
+    },
+    "false-surrender": {
+        "zh": "假跪真撞",
+        "power": 80,
+        "type": "dark",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "假装跪下，然后突然撞向对手。攻击必定会命中。"
+    },
+    "expanding-force": {
+        "zh": "广域战力",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在精神场地上使用时，威力会提高，并攻击所有对手。"
+    },
+    "steel-roller": {
+        "zh": "铁滚轮",
+        "power": 130,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用铁滚轮进行攻击。会破坏场上的场地效果。"
+    },
+    "scale-shot": {
+        "zh": "鳞射",
+        "power": 25,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "发射鳞片进行攻击。会降低自己的防御，但提高速度。"
+    },
+    "meteor-beam": {
+        "zh": "流星光束",
+        "power": 120,
+        "type": "rock",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "第１回合收集星光，第２回合发射光束进行攻击。"
+    },
+    "misty-explosion": {
+        "zh": "薄雾炸裂",
+        "power": 100,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "引起薄雾爆炸进行攻击。自己也会陷入昏厥。"
+    },
+    "grassy-glide": {
+        "zh": "青草滑梯",
+        "power": 55,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "在青草场地上使用时，必定能够先制攻击。"
+    },
+    "terrain-pulse": {
+        "zh": "大地波动",
+        "power": 50,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "根据场地的不同，招式的属性会改变。"
+    },
+    "burning-jealousy": {
+        "zh": "妒火",
+        "power": 70,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "嫉妒对手的能力提高，从而进行攻击。"
+    },
+    "lash-out": {
+        "zh": "泄愤",
+        "power": 75,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "如果上一回合有同伴倒下，威力会变成２倍。"
+    },
+    "corrosive-gas": {
+        "zh": "腐蚀气体",
+        "power": null,
+        "type": "poison",
+        "cls": "status",
+        "acc": 100,
+        "pp": 40,
+        "desc": "用腐蚀性气体包围对手，使所有宝可梦的携带物品效果消失。"
+    },
+    "coaching": {
+        "zh": "指导",
+        "power": null,
+        "type": "fighting",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "指导同伴，提高其攻击和防御。"
+    },
+    "poltergeist": {
+        "zh": "灵骚",
+        "power": 110,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 5,
+        "desc": "用骚灵现象攻击对手。如果对手没有携带物品，则会失败。"
+    },
+    "shell-side-arm": {
+        "zh": "臂贝武器",
+        "power": 90,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用臂贝武器进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "scorching-sands": {
+        "zh": "热沙大地",
+        "power": 70,
+        "type": "ground",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用热沙攻击对手。有时会让对手陷入灼伤状态。"
+    },
+    "jungle-healing": {
+        "zh": "丛林治疗",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "用丛林之力回复自己和同伴的ＨＰ，并治愈异常状态。"
+    },
+    "rising-voltage": {
+        "zh": "电力上升",
+        "power": 70,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "在电气场地上使用时，威力会变成２倍。"
+    },
+    "surging-strikes": {
+        "zh": "水流连打",
+        "power": 25,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用水流连续攻击对手３次。必定会击中要害。"
+    },
+    "dual-wingbeat": {
+        "zh": "双翼",
+        "power": 40,
+        "type": "flying",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用翅膀连续攻击对手２次。"
+    },
+    "skitter-smack": {
+        "zh": "爬击",
+        "power": 70,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用爬行攻击对手。会降低对手的特攻。"
+    },
+    "thunder-cage": {
+        "zh": "雷电囚笼",
+        "power": 80,
+        "type": "electric",
+        "cls": "special",
+        "acc": 90,
+        "pp": 15,
+        "desc": "将对手关在雷电囚笼中，在４～５回合内进行攻击。"
+    },
+    "fiery-wrath": {
+        "zh": "怒火中烧",
+        "power": 90,
+        "type": "dark",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "以怒火中烧的气势进行攻击。有时会使对手畏缩。"
+    },
+    "triple-axel": {
+        "zh": "三旋击",
+        "power": 20,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "连续攻击对手３次。每次击中，威力都会提高。"
+    },
+    "thunderous-kick": {
+        "zh": "雷鸣蹴击",
+        "power": 90,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "以雷鸣般的速度踢击对手。会降低对手的防御。"
+    },
+    "glacial-lance": {
+        "zh": "雪矛",
+        "power": 120,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用雪矛进行攻击。"
+    },
+    "dragon-energy": {
+        "zh": "巨龙威能",
+        "power": 150,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用巨龙威能进行攻击。自己的ＨＰ越少，威力越小。"
+    },
+    "flip-turn": {
+        "zh": "水流折返",
+        "power": 60,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "攻击对手后，快速返回，和后备宝可梦进行替换。"
+    },
+    "dire-claw": {
+        "zh": "克命爪",
+        "power": 80,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用毒爪攻击对手。有时会让对手陷入中毒、麻痹或睡眠状态。"
+    },
+    "wicked-blow": {
+        "zh": "暗冥强击",
+        "power": 75,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用暗冥之力进行攻击。必定会击中要害。"
+    },
+    "astral-barrage": {
+        "zh": "星碎",
+        "power": 120,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用星碎进行攻击。"
+    },
+    "eerie-spell": {
+        "zh": "诡异咒语",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用诡异咒语攻击对手。会降低对手的特防。"
+    },
+    "psyshield-bash": {
+        "zh": "屏障猛攻",
+        "power": 70,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用屏障猛攻对手。有时会提高自己的防御。"
+    },
+    "freezing-glare": {
+        "zh": "冰冷视线",
+        "power": 90,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用冰冷视线攻击对手。有时会让对手陷入冰冻状态。"
+    },
+    "mystical-power": {
+        "zh": "神秘之力",
+        "power": 70,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用神秘之力进行攻击。有时会提高自己的特攻。"
+    },
+    "victory-dance": {
+        "zh": "胜利之舞",
+        "power": 0,
+        "type": "fighting",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "跳起胜利之舞，提高自己的攻击、防御和速度。"
+    },
+    "power-shift": {
+        "zh": "力量转换",
+        "power": 0,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "转换自己的力量，提高攻击，降低防御。"
+    },
+    "chloroblast": {
+        "zh": "叶绿爆震",
+        "power": 150,
+        "type": "grass",
+        "cls": "special",
+        "acc": 95,
+        "pp": 5,
+        "desc": "用叶绿爆震进行攻击。自己也会受到伤害。"
+    },
+    "barb-barrage": {
+        "zh": "毒千针",
+        "power": 60,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用毒千针连续攻击对手２～５次。有时会让对手陷入中毒状态。"
+    },
+    "springtide-storm": {
+        "zh": "阳春风暴",
+        "power": 100,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 80,
+        "pp": 5,
+        "desc": "用阳春风暴进行攻击。有时会使对手混乱。"
+    },
+    "mountain-gale": {
+        "zh": "冰山风",
+        "power": 100,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 85,
+        "pp": 10,
+        "desc": "用冰山风进行攻击。有时会降低对手的防御。"
+    },
+    "esper-wing": {
+        "zh": "气场之翼",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用气场之翼进行攻击。"
+    },
+    "bitter-malice": {
+        "zh": "冤冤相报",
+        "power": 75,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用冤冤相报进行攻击。"
+    },
+    "triple-arrows": {
+        "zh": "三连箭",
+        "power": 90,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用三连箭进行攻击。有时会降低对手的防御。"
+    },
+    "raging-fury": {
+        "zh": "大愤慨",
+        "power": 120,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "在大愤慨状态下进行攻击。会降低自己的防御。"
+    },
+    "shelter": {
+        "zh": "闭关",
+        "power": 0,
+        "type": "steel",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "闭关防守，提高自己的防御和闪避率。"
+    },
+    "headlong-rush": {
+        "zh": "突飞猛扑",
+        "power": 120,
+        "type": "ground",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "以突飞猛扑之势进行攻击。"
+    },
+    "wave-crash": {
+        "zh": "波动冲",
+        "power": 120,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用波动冲进行攻击。自己也会受到伤害。"
+    },
+    "ceaseless-edge": {
+        "zh": "秘剑・千重涛",
+        "power": 65,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "用秘剑・千重涛进行攻击。"
+    },
+    "infernal-parade": {
+        "zh": "群魔乱舞",
+        "power": 60,
+        "type": "ghost",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用群魔乱舞进行攻击。"
+    },
+    "bleakwind-storm": {
+        "zh": "枯叶风暴",
+        "power": 100,
+        "type": "flying",
+        "cls": "special",
+        "acc": 80,
+        "pp": 10,
+        "desc": "用枯叶风暴进行攻击。有时会降低对手的命中率。"
+    },
+    "lunar-blessing": {
+        "zh": "新月祈祷",
+        "power": 0,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "向新月祈祷，回复自己和同伴的ＨＰ。"
+    },
+    "sandsear-storm": {
+        "zh": "热沙风暴",
+        "power": 100,
+        "type": "ground",
+        "cls": "special",
+        "acc": 80,
+        "pp": 10,
+        "desc": "用热沙风暴进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "tera-blast": {
+        "zh": "太晶爆发",
+        "power": 80,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用太晶之力进行攻击。招式的属性会随太晶属性变化。"
+    },
+    "stone-axe": {
+        "zh": "岩斧",
+        "power": 65,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 15,
+        "desc": "用岩斧进行攻击。会在对手场上设置隐形岩。"
+    },
+    "wildbolt-storm": {
+        "zh": "鸣雷风暴",
+        "power": 100,
+        "type": "electric",
+        "cls": "special",
+        "acc": 80,
+        "pp": 10,
+        "desc": "用鸣雷风暴进行攻击。有时会让对手陷入麻痹状态。"
+    },
+    "axe-kick": {
+        "zh": "下压踢",
+        "power": 120,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用下压踢进行攻击。如果踢偏则自己会受到伤害。"
+    },
+    "take-heart": {
+        "zh": "勇气填充",
+        "power": 0,
+        "type": "psychic",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "鼓起勇气，提高自己的特攻和特防。"
+    },
+    "last-respects": {
+        "zh": "扫墓",
+        "power": 50,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "扫墓进行攻击。如果有同伴倒下，威力会提高。"
+    },
+    "lumina-crash": {
+        "zh": "琉光冲激",
+        "power": 80,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用琉光冲激进行攻击。会大幅降低对手的特防。"
+    },
+    "jet-punch": {
+        "zh": "喷射拳",
+        "power": 60,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用喷射拳进行攻击。必定能够先制攻击。"
+    },
+    "spicy-extract": {
+        "zh": "辣椒精华",
+        "power": 0,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 15,
+        "desc": "撒出辣椒精华，提高对手的攻击，并大幅降低对手的防御。"
+    },
+    "silk-trap": {
+        "zh": "线阱",
+        "power": 0,
+        "type": "bug",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "设置线阱，降低替换上场的对手的速度。"
+    },
+    "spin-out": {
+        "zh": "疾速转轮",
+        "power": 100,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用疾速转轮进行攻击。会破坏场上的场地效果。"
+    },
+    "order-up": {
+        "zh": "上菜",
+        "power": 80,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "上菜进行攻击。会提高自己的攻击。"
+    },
+    "ice-spinner": {
+        "zh": "冰旋",
+        "power": 80,
+        "type": "ice",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用冰旋进行攻击。会破坏场上的场地效果。"
+    },
+    "revival-blessing": {
+        "zh": "复生祈祷",
+        "power": 0,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 1,
+        "desc": "祈祷复生，使一只昏厥的同伴以一半ＨＰ复活。"
+    },
+    "mortal-spin": {
+        "zh": "晶光转转",
+        "power": 30,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用晶光转转进行攻击。可以清除场上的陷阱。"
+    },
+    "doodle": {
+        "zh": "描绘",
+        "power": 0,
+        "type": "normal",
+        "cls": "status",
+        "acc": 100,
+        "pp": 10,
+        "desc": "描绘对手，使自己的特性和对手相同。"
+    },
+    "fillet-away": {
+        "zh": "甩肉",
+        "power": 0,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "甩掉赘肉，提高自己的速度，但降低防御。"
+    },
+    "glaive-rush": {
+        "zh": "巨剑突击",
+        "power": 120,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用巨剑突击进行攻击。下一回合自己将无法动弹。"
+    },
+    "population-bomb": {
+        "zh": "鼠数儿",
+        "power": 20,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用鼠数儿连续攻击对手１～１０次。"
+    },
+    "flower-trick": {
+        "zh": "千变万花",
+        "power": 70,
+        "type": "grass",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "用千变万花进行攻击。必定会击中要害。"
+    },
+    "kowtow-cleave": {
+        "zh": "仆刀",
+        "power": 85,
+        "type": "dark",
+        "cls": "physical",
+        "acc": null,
+        "pp": 10,
+        "desc": "用仆刀进行攻击。必定会命中。"
+    },
+    "psyblade": {
+        "zh": "精神剑",
+        "power": 80,
+        "type": "psychic",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用精神剑进行攻击。"
+    },
+    "hydro-steam": {
+        "zh": "水蒸气",
+        "power": 80,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用水蒸气进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "torch-song": {
+        "zh": "闪焰高歌",
+        "power": 80,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用闪焰高歌进行攻击。会提高自己的特攻。"
+    },
+    "salt-cure": {
+        "zh": "盐腌",
+        "power": 40,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+        "desc": "用盐腌进行攻击。会使对手在每回合受到伤害。"
+    },
+    "triple-dive": {
+        "zh": "三连钻",
+        "power": 30,
+        "type": "water",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 10,
+        "desc": "用三连钻连续攻击对手３次。"
+    },
+    "raging-bull": {
+        "zh": "怒牛",
+        "power": 90,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用怒牛进行攻击。会破坏场上的场地效果。"
+    },
+    "make-it-rain": {
+        "zh": "淘金潮",
+        "power": 120,
+        "type": "steel",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用淘金潮进行攻击。会降低自己的特攻。"
+    },
+    "collision-course": {
+        "zh": "全开猛撞",
+        "power": 100,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用全开猛撞进行攻击。"
+    },
+    "tidy-up": {
+        "zh": "大扫除",
+        "power": 0,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "大扫除，提高自己的攻击和速度，并清除场上的陷阱。"
+    },
+    "chilly-reception": {
+        "zh": "冷笑话",
+        "power": 0,
+        "type": "ice",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "讲冷笑话，在５回合内降下冰雹。"
+    },
+    "ruination": {
+        "zh": "大灾难",
+        "power": 1,
+        "type": "dark",
+        "cls": "special",
+        "acc": 90,
+        "pp": 10,
+        "desc": "引发大灾难，使对手的ＨＰ减半。"
+    },
+    "electro-drift": {
+        "zh": "闪电猛冲",
+        "power": 100,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用闪电猛冲进行攻击。"
+    },
+    "shed-tail": {
+        "zh": "断尾",
+        "power": 0,
+        "type": "normal",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "切断尾巴，制造替身，然后和后备宝可梦进行替换。"
+    },
+    "aqua-step": {
+        "zh": "流水旋舞",
+        "power": 80,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用流水旋舞进行攻击。会提高自己的速度。"
+    },
+    "snowscape": {
+        "zh": "雪景",
+        "power": 0,
+        "type": "ice",
+        "cls": "status",
+        "acc": null,
+        "pp": 10,
+        "desc": "在５回合内降下雪，提高冰属性宝可梦的防御。"
+    },
+    "chilling-water": {
+        "zh": "泼冷水",
+        "power": 50,
+        "type": "water",
+        "cls": "special",
+        "acc": 100,
+        "pp": 20,
+        "desc": "泼冷水进行攻击。会降低对手的攻击。"
+    },
+    "twin-beam": {
+        "zh": "双光束",
+        "power": 40,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用双光束连续攻击对手２次。有时会降低对手的特防。"
+    },
+    "trailblaze": {
+        "zh": "起草",
+        "power": 50,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "起草进行攻击。会提高自己的速度。"
+    },
+    "pounce": {
+        "zh": "虫扑",
+        "power": 50,
+        "type": "bug",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "虫扑进行攻击。会降低对手的速度。"
+    },
+    "hyper-drill": {
+        "zh": "强力钻",
+        "power": 100,
+        "type": "normal",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用强力钻进行攻击。容易击中要害。"
+    },
+    "bitter-blade": {
+        "zh": "悔念剑",
+        "power": 90,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用悔念剑进行攻击。可以回复给予对手伤害的一半ＨＰ。"
+    },
+    "double-shock": {
+        "zh": "电光双击",
+        "power": 120,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用电光双击进行攻击。自己也会受到伤害。"
+    },
+    "rage-fist": {
+        "zh": "愤怒之拳",
+        "power": 50,
+        "type": "ghost",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用愤怒之拳进行攻击。每次受到攻击，威力都会提高。"
+    },
+    "gigaton-hammer": {
+        "zh": "巨力锤",
+        "power": 160,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用巨力锤进行攻击。下一回合自己将无法动弹。"
+    },
+    "comeuppance": {
+        "zh": "复仇",
+        "power": 1,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "为倒下的同伴复仇。威力会变成１.５倍。"
+    },
+    "blazing-torque": {
+        "zh": "灼热暴冲",
+        "power": 80,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用灼热暴冲进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "magical-torque": {
+        "zh": "魔法暴冲",
+        "power": 100,
+        "type": "fairy",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用魔法暴冲进行攻击。"
+    },
+    "noxious-torque": {
+        "zh": "剧毒暴冲",
+        "power": 100,
+        "type": "poison",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用剧毒暴冲进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "armor-cannon": {
+        "zh": "铠农炮",
+        "power": 120,
+        "type": "fire",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用铠农炮进行攻击。会降低自己的防御和特防。"
+    },
+    "syrup-bomb": {
+        "zh": "糖浆炸弹",
+        "power": 60,
+        "type": "grass",
+        "cls": "special",
+        "acc": 85,
+        "pp": 10,
+        "desc": "用糖浆炸弹进行攻击。会降低对手的速度。"
+    },
+    "matcha-gotcha": {
+        "zh": "刷刷茶炮",
+        "power": 80,
+        "type": "grass",
+        "cls": "special",
+        "acc": 90,
+        "pp": 15,
+        "desc": "用刷刷茶炮进行攻击。有时会让对手陷入灼伤状态。"
+    },
+    "ivy-cudgel": {
+        "zh": "棘藤棒",
+        "power": 100,
+        "type": "grass",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用棘藤棒进行攻击。容易击中要害。"
+    },
+    "combat-torque": {
+        "zh": "格斗暴冲",
+        "power": 100,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用格斗暴冲进行攻击。"
+    },
+    "tera-starstorm": {
+        "zh": "晶光星群",
+        "power": 120,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用晶光星群进行攻击。"
+    },
+    "blood-moon": {
+        "zh": "血月",
+        "power": 140,
+        "type": "normal",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用血月进行攻击。下一回合自己将无法动弹。"
+    },
+    "thunderclap": {
+        "zh": "迅雷",
+        "power": 70,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "以迅雷之势进行攻击。必定能够先制攻击。"
+    },
+    "hard-press": {
+        "zh": "硬压",
+        "power": 0,
+        "type": "steel",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用硬压进行攻击。自己的ＨＰ越少，威力越大。"
+    },
+    "wicked-torque": {
+        "zh": "黑暗暴冲",
+        "power": 80,
+        "type": "dark",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用黑暗暴冲进行攻击。"
+    },
+    "electro-shot": {
+        "zh": "电光束",
+        "power": 130,
+        "type": "electric",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "第１回合收集电力，第２回合发射光束进行攻击。"
+    },
+    "alluring-voice": {
+        "zh": "魅诱之声",
+        "power": 80,
+        "type": "fairy",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用魅诱之声进行攻击。会降低对手的特攻。"
+    },
+    "tachyon-cutter": {
+        "zh": "迅子利刃",
+        "power": 50,
+        "type": "steel",
+        "cls": "special",
+        "acc": 0,
+        "pp": 10,
+        "desc": "用迅子利刃进行攻击。必定会命中。"
+    },
+    "temper-flare": {
+        "zh": "豁出去",
+        "power": 75,
+        "type": "fire",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 10,
+        "desc": "豁出去进行攻击。会降低自己的防御。"
+    },
+    "aqua-cutter": {
+        "zh": "水波刀",
+        "power": 70,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 20,
+        "desc": "用水波刀进行攻击。容易击中要害。"
+    },
+    "supercell-slam": {
+        "zh": "闪电强袭",
+        "power": 100,
+        "type": "electric",
+        "cls": "physical",
+        "acc": 95,
+        "pp": 15,
+        "desc": "用闪电强袭进行攻击。自己也会受到伤害。"
+    },
+    "malignant-chain": {
+        "zh": "邪毒锁链",
+        "power": 100,
+        "type": "poison",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用邪毒锁链进行攻击。有时会让对手陷入中毒状态。"
+    },
+    "fickle-beam": {
+        "zh": "随机光",
+        "power": 80,
+        "type": "dragon",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "发射随机光进行攻击。招式的属性会随机变化。"
+    },
+    "upper-hand": {
+        "zh": "快手还击",
+        "power": 65,
+        "type": "fighting",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 15,
+         "desc": "如果对手在本回合使出先制招式，则可以抢先攻击并使其畏缩。"
+    },
+    "mighty-cleave": {
+        "zh": "强刃攻击",
+        "power": 95,
+        "type": "rock",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用强刃进行攻击。容易击中要害。"
+    },
+    "psychic-noise": {
+        "zh": "精神噪音",
+        "power": 75,
+        "type": "psychic",
+        "cls": "special",
+        "acc": 100,
+        "pp": 10,
+        "desc": "用精神噪音进行攻击。在２回合内，对手无法回复ＨＰ。"
+    },
+    "dragon-cheer": {
+        "zh": "龙声鼓舞",
+        "power": 0,
+        "type": "dragon",
+        "cls": "status",
+        "acc": 0,
+        "pp": 15,
+        "desc": "用龙声鼓舞同伴，让我方招式容易击中要害，对龙属性鼓舞效果会增强。"
+    },
+     "burning-bulwark": {
+        "zh": "火焰守护",
+        "power": 0,
+        "type": "fire",
+        "cls": "status",
+        "acc": 0,
+        "pp": 10,
+        "desc": "完全抵挡对手的攻击。同时让接触到自己的对手灼伤。"
+    },
+    "shadow-blitz": {
+        "zh": null,
+        "power": 40,
+        "type": "shadow",
+        "cls": "physical",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-blast": {
+        "zh": null,
+        "power": 80,
+        "type": "shadow",
+        "cls": "physical",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-bolt": {
+        "zh": null,
+        "power": 75,
+        "type": "shadow",
+        "cls": "special",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-break": {
+        "zh": null,
+        "power": 75,
+        "type": "shadow",
+        "cls": "physical",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-end": {
+        "zh": null,
+        "power": 120,
+        "type": "shadow",
+        "cls": "physical",
+        "acc": 60,
+        "pp": null
+    },
+    "shadow-chill": {
+        "zh": null,
+        "power": 75,
+        "type": "shadow",
+        "cls": "special",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-rush": {
+        "zh": null,
+        "power": 55,
+        "type": "shadow",
+        "cls": "physical",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-rave": {
+        "zh": null,
+        "power": 70,
+        "type": "shadow",
+        "cls": "special",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-storm": {
+        "zh": null,
+        "power": 95,
+        "type": "shadow",
+        "cls": "special",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-wave": {
+        "zh": null,
+        "power": 50,
+        "type": "shadow",
+        "cls": "special",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-down": {
+        "zh": null,
+        "power": null,
+        "type": "shadow",
+        "cls": "status",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-half": {
+        "zh": null,
+        "power": null,
+        "type": "shadow",
+        "cls": "special",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-fire": {
+        "zh": null,
+        "power": 75,
+        "type": "shadow",
+        "cls": "special",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-hold": {
+        "zh": null,
+        "power": null,
+        "type": "shadow",
+        "cls": "status",
+        "acc": null,
+        "pp": null
+    },
+    "shadow-mist": {
+        "zh": null,
+        "power": null,
+        "type": "shadow",
+        "cls": "status",
+        "acc": 100,
+        "pp": null
+    },
+    "shadow-shed": {
+        "zh": null,
+        "power": null,
+        "type": "shadow",
+        "cls": "status",
+        "acc": null,
+        "pp": null
+    },
+    "shadow-panic": {
+        "zh": null,
+        "power": null,
+        "type": "shadow",
+        "cls": "status",
+        "acc": 90,
+        "pp": null
+    },
+    "shadow-sky": {
+        "zh": null,
+        "power": null,
+        "type": "shadow",
+        "cls": "status",
+        "acc": null,
+        "pp": null
+    },
+    "perish-pulse": {
+        "zh": "寂灭波动",
+        "power": 90,
+        "type": "dark",
+        "cls": "special",
+        "acc": 100,
+        "pp": 5,
+        "desc": "吸收周围全体生命之力，并散发死亡气息封锁回复效果。有时会时目标陷入睡眠。能够压制妖精系宝可梦。"
+    },
+    "life-surge": {
+        "zh": "生命涌动",
+        "power": null,
+        "type": "grass",
+        "cls": "status",
+        "acc": null,
+        "pp": 5,
+        "desc": "源源不断释放生命之力，解除目标异常状态并回复最大生命值的2/3。"
+    },
+    "wind-vortex": {
+        "zh": "风涡",
+        "power": 90,
+        "type": "flying",
+        "cls": "special",
+        "acc": 80,
+        "pp": 10,
+        "desc": "制造风涡拖困目标，降低其速度。"
+    },
+    "dragon-impact": {
+        "zh": "龙之震荡",
+        "power": 80,
+        "type": "dragon",
+        "cls": "physical",
+        "acc": 90,
+        "pp": 10,
+        "desc": "用可以蛮力进行破坏，能够击破守住并对钢属性造成2倍伤害。"
+    },
+    "tidal-slam": {
+        "zh": "涛涌",
+        "power": 100,
+        "type": "water",
+        "cls": "physical",
+        "acc": 100,
+        "pp": 5,
+        "desc": "用身体裹起巨浪撞击，攻击全部对手宝可梦，有时会使对手混乱。"
+    },
+    "offshore-ballads": {
+        "zh": "鲸鸣",
+        "power": 60,
+        "type": "water",
+        "cls": "special",
+        "acc": 95,
+        "pp": 20,
+        "desc": "吟唱空灵而悠远的歌谣，造成伤害并降低听到宝可梦的防御。"
+    }
+}
